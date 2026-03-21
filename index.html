@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ORKD CORP | Optimized Responsive Kinetic Design</title>
-<meta name="description" content="ORKD CORP transforms brands through bold design, app development, and digital strategy. Call (980) 422-1679.">
+<meta name="description" content="ORKD CORP transforms brands through bold design, app development, grant writing, and digital strategy. Call (980) 422-1679.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
@@ -18,34 +18,28 @@ html{scroll-behavior:smooth;overflow-x:hidden}
   --font-h:'Rajdhani','Arial',sans-serif;
   --font-m:'Space Mono','Courier New',monospace;
 }
-body{
-  min-height:100vh;
-  background:#020c1e;
-  background-image:linear-gradient(180deg,#020c1e 0%,#041228 10%,#061a34 20%,#082244 30%,#0a2a52 40%,#0d3260 50%,#0a2a52 60%,#082244 70%,#061a34 80%,#041228 90%,#020c1e 100%);
-  background-attachment:fixed;
-  color:#fff;font-family:var(--font-h);overflow-x:hidden;cursor:none;
-}
+body{min-height:100vh;background:#020c1e;background-image:linear-gradient(180deg,#020c1e 0%,#041228 10%,#061a34 20%,#082244 30%,#0a2a52 40%,#0d3260 50%,#0a2a52 60%,#082244 70%,#061a34 80%,#041228 90%,#020c1e 100%);background-attachment:fixed;color:#fff;font-family:var(--font-h);overflow-x:hidden;cursor:none;}
 @media(max-width:768px){body{cursor:auto}}
 a{text-decoration:none;color:inherit}
 #cur-dot{position:fixed;width:8px;height:8px;background:var(--cyan);border-radius:50%;pointer-events:none;z-index:9999;left:0;top:0;transform:translate(-50%,-50%);box-shadow:0 0 10px var(--cyan)}
 #cur-ring{position:fixed;width:34px;height:34px;border:2px solid var(--pink);border-radius:50%;pointer-events:none;z-index:9998;left:0;top:0;transform:translate(-50%,-50%);opacity:.6;transition:border-color .3s,transform .3s}
 @media(max-width:768px){#cur-dot,#cur-ring{display:none}}
 #bgcanvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.6}
-nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:18px 48px;background:rgba(2,12,30,.55);backdrop-filter:blur(18px);border-bottom:1px solid rgba(0,245,255,.15);transition:padding .4s,background .4s}
-nav.up{padding:12px 48px;background:rgba(2,12,30,.93);border-bottom-color:rgba(0,245,255,.35)}
-.nav-logo{font-family:var(--font-d);font-size:20px;font-weight:900;letter-spacing:5px;color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,.6)}
-.nav-links{display:flex;gap:30px;list-style:none}
-.nav-links a{font-family:var(--font-d);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.7);transition:color .3s}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:14px 48px;background:rgba(2,12,30,.55);backdrop-filter:blur(18px);border-bottom:1px solid rgba(0,245,255,.15);transition:padding .4s,background .4s}
+nav.up{padding:10px 48px;background:rgba(2,12,30,.93);border-bottom-color:rgba(0,245,255,.35)}
+.nav-logo img{height:52px;width:auto;display:block;filter:drop-shadow(0 0 12px rgba(0,245,255,.5))}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{font-family:var(--font-d);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.7);transition:color .3s}
 .nav-links a:hover{color:var(--cyan)}
-.nav-btn{font-family:var(--font-d);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#000;background:linear-gradient(135deg,var(--cyan),var(--green));padding:10px 22px;border:none;cursor:pointer;clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%);transition:all .3s}
+.nav-btn{font-family:var(--font-d);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#000;background:linear-gradient(135deg,var(--cyan),var(--green));padding:10px 22px;border:none;cursor:pointer;clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%);transition:all .3s;display:inline-block}
 .nav-btn:hover{background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;transform:translateY(-2px)}
 .hbg{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
 .hbg span{display:block;width:24px;height:2px;background:var(--cyan)}
-.mob-menu{display:none;position:fixed;top:62px;left:0;right:0;background:rgba(2,12,30,.97);backdrop-filter:blur(20px);padding:28px 32px;flex-direction:column;gap:20px;border-bottom:1px solid rgba(0,245,255,.2);z-index:99}
+.mob-menu{display:none;position:fixed;top:80px;left:0;right:0;background:rgba(2,12,30,.97);backdrop-filter:blur(20px);padding:28px 32px;flex-direction:column;gap:20px;border-bottom:1px solid rgba(0,245,255,.2);z-index:99}
 .mob-menu.show{display:flex}
-.mob-menu a{font-family:var(--font-d);font-size:14px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.8);transition:color .3s;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.mob-menu a{font-family:var(--font-d);font-size:13px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.8);transition:color .3s;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.06)}
 .mob-menu a:hover{color:var(--cyan)}
-@media(max-width:768px){nav{padding:14px 22px}.nav-links{display:none}.hbg{display:flex}.nav-btn{display:none}}
+@media(max-width:768px){nav{padding:12px 22px}.nav-links{display:none}.hbg{display:flex}.nav-btn{display:none}}
 section{position:relative;z-index:1}
 #hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 80px;overflow:hidden}
 .hero-glow{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;animation:gfloat 8s ease-in-out infinite}
@@ -54,16 +48,19 @@ section{position:relative;z-index:1}
 .g3{width:320px;height:320px;background:radial-gradient(circle,rgba(155,48,255,.18),transparent 70%);top:40%;left:8%;animation-delay:-5s}
 .g4{width:260px;height:260px;background:radial-gradient(circle,rgba(57,255,20,.15),transparent 70%);top:15%;right:12%;animation-delay:-2s}
 @keyframes gfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-36px)}}
-.hero-badge{font-family:var(--font-m);font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--cyan);border:1px solid rgba(0,245,255,.45);padding:7px 22px;margin-bottom:40px;display:inline-block;position:relative;animation:fadein .8s ease both}
+.hero-logo{margin-bottom:32px;animation:fadein .8s ease both}
+.hero-logo img{height:180px;width:auto;margin:0 auto;filter:drop-shadow(0 0 30px rgba(0,245,255,.4)) drop-shadow(0 0 60px rgba(255,45,155,.2));animation:logopulse 4s ease-in-out infinite}
+@keyframes logopulse{0%,100%{filter:drop-shadow(0 0 30px rgba(0,245,255,.4)) drop-shadow(0 0 60px rgba(255,45,155,.2))}50%{filter:drop-shadow(0 0 50px rgba(0,245,255,.7)) drop-shadow(0 0 80px rgba(255,45,155,.4))}}
+.hero-badge{font-family:var(--font-m);font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--cyan);border:1px solid rgba(0,245,255,.45);padding:7px 22px;margin-bottom:32px;display:inline-block;position:relative;animation:fadein .8s ease .1s both}
 .hero-badge::before{content:'';position:absolute;left:-7px;top:50%;transform:translateY(-50%);width:6px;height:6px;background:var(--cyan);border-radius:50%;animation:blink 1.5s ease infinite}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
-.hero-h1{font-family:var(--font-d);font-size:clamp(36px,8vw,100px);font-weight:900;line-height:.95;margin-bottom:28px;animation:fadein .9s ease .1s both}
+.hero-h1{font-family:var(--font-d);font-size:clamp(32px,7vw,90px);font-weight:900;line-height:.95;margin-bottom:24px;animation:fadein .9s ease .2s both}
 .h1-line1{display:block;color:var(--cyan);text-shadow:0 0 40px rgba(0,245,255,.5)}
 .h1-line2{display:block;color:var(--yellow);text-shadow:0 0 40px rgba(255,214,0,.5)}
 .h1-sub{display:block;font-size:.38em;letter-spacing:6px;color:rgba(255,255,255,.5);margin-top:16px;font-weight:400;font-family:var(--font-m)}
-.hero-p{font-family:var(--font-h);font-size:clamp(16px,2vw,21px);color:rgba(255,255,255,.65);max-width:600px;line-height:1.75;margin-bottom:52px;animation:fadein .9s ease .2s both}
+.hero-p{font-family:var(--font-h);font-size:clamp(16px,2vw,21px);color:rgba(255,255,255,.65);max-width:620px;line-height:1.75;margin-bottom:48px;animation:fadein .9s ease .3s both}
 .hero-p strong{color:var(--green);font-weight:700}
-.hero-btns{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-bottom:72px;animation:fadein .9s ease .3s both}
+.hero-btns{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-bottom:64px;animation:fadein .9s ease .4s both}
 .btn-glow{font-family:var(--font-d);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#000;background:linear-gradient(135deg,var(--cyan),var(--green));padding:18px 40px;border:none;cursor:pointer;clip-path:polygon(12px 0%,100% 0%,calc(100% - 12px) 100%,0% 100%);transition:all .35s;display:inline-block;position:relative;overflow:hidden}
 .btn-glow::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--pink),var(--purple));opacity:0;transition:opacity .3s}
 .btn-glow:hover{transform:translateY(-4px);color:#fff;box-shadow:0 18px 50px rgba(0,245,255,.35)}
@@ -71,8 +68,8 @@ section{position:relative;z-index:1}
 .btn-glow span{position:relative;z-index:1}
 .btn-outline{font-family:var(--font-d);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--cyan);border:1.5px solid rgba(0,245,255,.55);padding:18px 40px;clip-path:polygon(12px 0%,100% 0%,calc(100% - 12px) 100%,0% 100%);transition:all .3s;background:rgba(0,245,255,.04);display:inline-block}
 .btn-outline:hover{background:rgba(0,245,255,.14);transform:translateY(-4px);box-shadow:0 18px 50px rgba(0,245,255,.18)}
-.hero-stats{display:flex;gap:56px;flex-wrap:wrap;justify-content:center;animation:fadein .9s ease .4s both}
-.stat-n{font-family:var(--font-d);font-size:clamp(28px,4vw,48px);font-weight:900;color:var(--cyan);display:block;text-shadow:0 0 20px rgba(0,245,255,.5)}
+.hero-stats{display:flex;gap:52px;flex-wrap:wrap;justify-content:center;animation:fadein .9s ease .5s both}
+.stat-n{font-family:var(--font-d);font-size:clamp(26px,4vw,46px);font-weight:900;color:var(--cyan);display:block;text-shadow:0 0 20px rgba(0,245,255,.5)}
 .stat-l{font-family:var(--font-m);font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-top:4px;display:block}
 .scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer}
 .scroll-hint span{font-family:var(--font-m);font-size:10px;letter-spacing:2px;color:rgba(255,255,255,.3)}
@@ -84,129 +81,137 @@ section{position:relative;z-index:1}
 @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .tick-item{font-family:var(--font-d);font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;white-space:nowrap;color:rgba(255,255,255,.3);display:flex;align-items:center;gap:18px}
 .tick-dot{width:4px;height:4px;border-radius:50%;background:var(--cyan);flex-shrink:0}
-.sec-wrap{padding:130px 48px;max-width:1380px;margin:0 auto}
+.sec-wrap{padding:120px 48px;max-width:1380px;margin:0 auto}
 .sec-label{font-family:var(--font-m);font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--cyan);margin-bottom:14px;display:flex;align-items:center;gap:10px}
 .sec-label::before{content:'//';color:var(--pink)}
-.sec-h2{font-family:var(--font-d);font-size:clamp(28px,5vw,58px);font-weight:900;line-height:1.1;margin-bottom:16px;color:#fff}
-.sec-p{font-family:var(--font-h);font-size:18px;color:rgba(255,255,255,.5);max-width:500px;line-height:1.7;margin-bottom:72px}
+.sec-h2{font-family:var(--font-d);font-size:clamp(26px,5vw,56px);font-weight:900;line-height:1.1;margin-bottom:16px;color:#fff}
+.sec-p{font-family:var(--font-h);font-size:18px;color:rgba(255,255,255,.5);max-width:500px;line-height:1.7;margin-bottom:64px}
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
 @media(max-width:1100px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.svc-grid{grid-template-columns:1fr}}
-.svc-card{padding:44px 36px;background:rgba(8,22,60,.45);border:1px solid rgba(255,255,255,.07);backdrop-filter:blur(8px);position:relative;overflow:hidden;transition:transform .4s,border-color .4s;cursor:default}
+.svc-card{padding:40px 32px;background:rgba(8,22,60,.45);border:1px solid rgba(255,255,255,.07);backdrop-filter:blur(8px);position:relative;overflow:hidden;transition:transform .4s,border-color .4s;cursor:default}
 .svc-card:hover{transform:translateY(-8px);border-color:var(--ac,var(--cyan))}
 .svc-card:hover .svc-bar{width:100%}
 .svc-card:hover .svc-icon{transform:scale(1.15) rotate(-5deg)}
-.svc-num{position:absolute;top:20px;right:20px;font-family:var(--font-m);font-size:11px;color:rgba(255,255,255,.14)}
-.svc-icon{font-size:44px;margin-bottom:20px;display:block;transition:transform .4s}
-.svc-bar{height:2px;width:36px;background:var(--ac,var(--cyan));margin-bottom:16px;transition:width .4s}
-.svc-title{font-family:var(--font-h);font-size:21px;font-weight:700;margin-bottom:12px;color:#fff}
-.svc-desc{font-family:var(--font-h);font-size:15px;line-height:1.8;color:rgba(255,255,255,.5);margin-bottom:20px}
-.svc-tags{display:flex;flex-wrap:wrap;gap:7px}
-.svc-tag{font-family:var(--font-m);font-size:10px;color:var(--ac,var(--cyan));border:1px solid currentColor;padding:3px 9px;opacity:.7}
-#why{padding:130px 48px;background:linear-gradient(180deg,transparent,rgba(0,245,255,.025) 40%,rgba(255,45,155,.025) 60%,transparent)}
+.svc-num{position:absolute;top:18px;right:18px;font-family:var(--font-m);font-size:11px;color:rgba(255,255,255,.14)}
+.svc-icon{font-size:40px;margin-bottom:18px;display:block;transition:transform .4s}
+.svc-bar{height:2px;width:36px;background:var(--ac,var(--cyan));margin-bottom:14px;transition:width .4s}
+.svc-title{font-family:var(--font-h);font-size:20px;font-weight:700;margin-bottom:10px;color:#fff}
+.svc-desc{font-family:var(--font-h);font-size:14px;line-height:1.8;color:rgba(255,255,255,.5);margin-bottom:18px}
+.svc-tags{display:flex;flex-wrap:wrap;gap:6px}
+.svc-tag{font-family:var(--font-m);font-size:10px;color:var(--ac,var(--cyan));border:1px solid currentColor;padding:3px 8px;opacity:.7}
+#why{padding:120px 48px;background:linear-gradient(180deg,transparent,rgba(0,245,255,.025) 40%,rgba(255,45,155,.025) 60%,transparent)}
 .why-inner{max-width:1380px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
 @media(max-width:900px){.why-inner{grid-template-columns:1fr}}
-.why-vis{position:relative;aspect-ratio:1;max-width:440px;margin:0 auto;display:flex;align-items:center;justify-content:center}
+.why-vis{position:relative;aspect-ratio:1;max-width:420px;margin:0 auto;display:flex;align-items:center;justify-content:center}
 .w-ring{position:absolute;border-radius:50%;border:1px solid;animation:spin 10s linear infinite}
 .wr1{width:82%;height:82%;border-color:rgba(0,245,255,.28);animation-duration:16s}
 .wr2{width:62%;height:62%;border-color:rgba(255,45,155,.28);animation-duration:11s;animation-direction:reverse}
 .wr3{width:42%;height:42%;border-color:rgba(57,255,20,.28);animation-duration:7s}
 .w-dot{position:absolute;width:8px;height:8px;border-radius:50%;top:-4px;left:50%;transform:translateX(-50%)}
 @keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-.why-center{position:relative;z-index:2;text-align:center;font-family:var(--font-d);font-size:44px;font-weight:900;color:var(--cyan);text-shadow:0 0 30px rgba(0,245,255,.5);line-height:1}
+.why-center{position:relative;z-index:2;text-align:center;font-family:var(--font-d);font-size:40px;font-weight:900;color:var(--cyan);text-shadow:0 0 30px rgba(0,245,255,.5);line-height:1}
 .why-center small{display:block;font-family:var(--font-m);font-size:11px;letter-spacing:3px;color:rgba(255,255,255,.45);margin-top:8px;text-shadow:none}
-.why-list{display:flex;flex-direction:column;gap:24px}
-.why-feat{display:flex;gap:18px;align-items:flex-start;padding:22px 20px;border-left:2px solid transparent;transition:all .3s}
+.why-list{display:flex;flex-direction:column;gap:22px}
+.why-feat{display:flex;gap:16px;align-items:flex-start;padding:20px 18px;border-left:2px solid transparent;transition:all .3s}
 .why-feat:hover{border-left-color:var(--fc,var(--cyan));background:rgba(255,255,255,.025);transform:translateX(6px)}
-.feat-ico{width:46px;height:46px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:20px;border:1px solid var(--fc,var(--cyan));color:var(--fc,var(--cyan))}
-.feat-title{font-family:var(--font-h);font-size:16px;font-weight:700;margin-bottom:5px;color:var(--fc,var(--cyan))}
+.feat-ico{width:44px;height:44px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:20px;border:1px solid var(--fc,var(--cyan));color:var(--fc,var(--cyan))}
+.feat-title{font-family:var(--font-h);font-size:15px;font-weight:700;margin-bottom:4px;color:var(--fc,var(--cyan))}
 .feat-desc{font-family:var(--font-h);font-size:14px;color:rgba(255,255,255,.5);line-height:1.7}
-.proc-list{display:flex;flex-direction:column;margin-top:68px}
-.proc-step{display:grid;grid-template-columns:76px 1fr;gap:32px;align-items:flex-start;padding-bottom:52px;position:relative}
-.proc-step::after{content:'';position:absolute;left:37px;top:76px;bottom:0;width:1px;background:linear-gradient(to bottom,var(--sc,var(--cyan)),transparent)}
+.proc-list{display:flex;flex-direction:column;margin-top:64px}
+.proc-step{display:grid;grid-template-columns:72px 1fr;gap:28px;align-items:flex-start;padding-bottom:48px;position:relative}
+.proc-step::after{content:'';position:absolute;left:35px;top:72px;bottom:0;width:1px;background:linear-gradient(to bottom,var(--sc,var(--cyan)),transparent)}
 .proc-step:last-child::after{display:none}
-.proc-num{width:76px;height:76px;border:2px solid var(--sc,var(--cyan));display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-size:18px;font-weight:900;color:var(--sc,var(--cyan));transition:all .4s}
+.proc-num{width:72px;height:72px;border:2px solid var(--sc,var(--cyan));display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-size:18px;font-weight:900;color:var(--sc,var(--cyan));transition:all .4s}
 .proc-step:hover .proc-num{background:var(--sc,var(--cyan));color:#000;box-shadow:0 0 36px var(--sc,var(--cyan))}
-.proc-body{padding-top:14px}
-.proc-title{font-family:var(--font-h);font-size:23px;font-weight:700;margin-bottom:10px;color:#fff}
-.proc-desc{font-family:var(--font-h);font-size:15px;color:rgba(255,255,255,.5);line-height:1.8;max-width:580px}
-#work{padding:130px 48px}
-.work-hd{max-width:1380px;margin:0 auto 52px}
-.work-grid{max-width:1380px;margin:0 auto;display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
-.w-item{position:relative;overflow:hidden;background:rgba(6,18,50,.65);cursor:pointer;transition:transform .4s}
-.w-item:hover{transform:scale(.98)}
-.w-item:hover .w-ov{opacity:1}
-.w-item:hover .w-ph{transform:scale(1.06)}
-.wi1{grid-column:1/8;aspect-ratio:16/9}.wi2{grid-column:8/13;aspect-ratio:4/3}
-.wi3{grid-column:1/5;aspect-ratio:4/3}.wi4{grid-column:5/9;aspect-ratio:4/3}.wi5{grid-column:9/13;aspect-ratio:4/3}
-.w-ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:56px;color:rgba(255,255,255,.08);transition:transform .6s}
-.w-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.9) 25%,rgba(0,0,0,.1));opacity:0;transition:opacity .4s;display:flex;flex-direction:column;justify-content:flex-end;padding:26px}
-.w-cat{font-family:var(--font-m);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--cyan);margin-bottom:6px}
-.w-title{font-family:var(--font-h);font-size:19px;font-weight:700;color:#fff}
-.w-arr{position:absolute;top:18px;right:18px;width:36px;height:36px;border:1px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;font-size:16px;transition:all .3s}
-.w-item:hover .w-arr{background:var(--cyan);border-color:var(--cyan);color:#000}
-@media(max-width:1000px){.work-grid{grid-template-columns:1fr 1fr}.wi1,.wi2,.wi3,.wi4,.wi5{grid-column:auto;aspect-ratio:4/3}}
+.proc-body{padding-top:12px}
+.proc-title{font-family:var(--font-h);font-size:22px;font-weight:700;margin-bottom:8px;color:#fff}
+.proc-desc{font-family:var(--font-h);font-size:15px;color:rgba(255,255,255,.5);line-height:1.8;max-width:560px}
+#work{padding:120px 48px}
+.work-hd{max-width:1380px;margin:0 auto 48px}
+.portfolio-filter{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:40px}
+.pf-btn{font-family:var(--font-m);font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.15);padding:8px 18px;cursor:pointer;background:none;transition:all .3s}
+.pf-btn:hover,.pf-btn.active{border-color:var(--cyan);color:var(--cyan);background:rgba(0,245,255,.08)}
+.work-grid{max-width:1380px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:1000px){.work-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.work-grid{grid-template-columns:1fr}}
-#testimonials{padding:130px 48px;background:linear-gradient(180deg,transparent,rgba(155,48,255,.04) 50%,transparent)}
-.test-inner{max-width:1200px;margin:0 auto}
-.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:68px}
+.w-item{position:relative;overflow:hidden;border-radius:2px;cursor:pointer;transition:transform .4s;aspect-ratio:4/3}
+.w-item:hover{transform:scale(.97)}
+.w-item:hover .w-ov{opacity:1}
+.w-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.w-item:hover img{transform:scale(1.08)}
+.w-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.92) 30%,rgba(0,0,0,.1));opacity:0;transition:opacity .4s;display:flex;flex-direction:column;justify-content:flex-end;padding:24px}
+.w-cat{font-family:var(--font-m);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--cyan);margin-bottom:6px}
+.w-title{font-family:var(--font-h);font-size:18px;font-weight:700;color:#fff;margin-bottom:8px}
+.w-desc{font-family:var(--font-h);font-size:13px;color:rgba(255,255,255,.6);line-height:1.5}
+.w-arr{position:absolute;top:16px;right:16px;width:34px;height:34px;border:1px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;font-size:14px;transition:all .3s}
+.w-item:hover .w-arr{background:var(--cyan);border-color:var(--cyan);color:#000}
+.view-more-wrap{text-align:center;margin-top:48px}
+#testimonials{padding:120px 48px;background:linear-gradient(180deg,transparent,rgba(155,48,255,.04) 50%,transparent)}
+.test-inner{max-width:1300px;margin:0 auto}
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:64px}
 @media(max-width:900px){.test-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.test-grid{grid-template-columns:1fr}}
-.t-card{padding:36px;border:1px solid rgba(255,255,255,.08);background:rgba(6,18,50,.5);backdrop-filter:blur(10px);transition:all .4s}
-.t-card:hover{border-color:rgba(0,245,255,.3);transform:translateY(-7px)}
-.t-stars{color:var(--yellow);font-size:14px;letter-spacing:2px;margin-bottom:16px}
-.t-quote{font-family:var(--font-d);font-size:72px;color:var(--cyan);opacity:.16;line-height:.55;margin-bottom:20px;display:block}
-.t-text{font-family:var(--font-h);font-size:15px;line-height:1.85;color:rgba(255,255,255,.65);margin-bottom:26px;font-style:italic}
-.t-auth{display:flex;align-items:center;gap:13px}
-.t-av{width:44px;height:44px;border-radius:50%;border:2px solid var(--cyan);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-size:13px;font-weight:900;background:linear-gradient(135deg,#0e2147,#0a1628);color:var(--cyan)}
-.t-name{font-family:var(--font-h);font-size:15px;font-weight:700;color:#fff}
+.t-card{padding:32px;border:1px solid rgba(255,255,255,.08);background:rgba(6,18,50,.5);backdrop-filter:blur(10px);transition:all .4s}
+.t-card:hover{border-color:rgba(0,245,255,.3);transform:translateY(-6px)}
+.t-stars{color:var(--yellow);font-size:13px;letter-spacing:2px;margin-bottom:14px}
+.t-quote{font-family:var(--font-d);font-size:60px;color:var(--cyan);opacity:.16;line-height:.55;margin-bottom:16px;display:block}
+.t-text{font-family:var(--font-h);font-size:14px;line-height:1.85;color:rgba(255,255,255,.65);margin-bottom:22px;font-style:italic}
+.t-auth{display:flex;align-items:center;gap:12px}
+.t-av{width:42px;height:42px;border-radius:50%;border:2px solid var(--cyan);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-size:12px;font-weight:900;background:linear-gradient(135deg,#0e2147,#0a1628);color:var(--cyan)}
+.t-name{font-family:var(--font-h);font-size:14px;font-weight:700;color:#fff}
 .t-role{font-family:var(--font-m);font-size:10px;color:rgba(255,255,255,.4);margin-top:2px}
-.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:68px}
+.test-more-wrap{margin-top:32px;text-align:center}
+.test-dropdown{display:none;margin-top:24px}
+.test-dropdown.open{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:900px){.test-dropdown.open{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.test-dropdown.open{grid-template-columns:1fr}}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:64px}
 @media(max-width:900px){.price-grid{grid-template-columns:1fr;gap:12px}}
-.p-card{padding:50px 36px;border:1px solid rgba(255,255,255,.08);background:rgba(6,18,50,.5);backdrop-filter:blur(10px);position:relative;overflow:hidden;transition:all .4s}
+.p-card{padding:48px 34px;border:1px solid rgba(255,255,255,.08);background:rgba(6,18,50,.5);backdrop-filter:blur(10px);position:relative;overflow:hidden;transition:all .4s}
 .p-card.feat{border-color:var(--cyan);background:rgba(0,245,255,.07);transform:scaleY(1.02);z-index:2}
 .p-card:hover:not(.feat){border-color:rgba(255,255,255,.2);transform:translateY(-7px)}
 .p-badge{position:absolute;top:0;left:50%;transform:translateX(-50%);font-family:var(--font-d);font-size:10px;letter-spacing:2px;font-weight:700;background:linear-gradient(135deg,var(--cyan),var(--green));color:#000;padding:5px 18px}
 .p-tier{font-family:var(--font-m);font-size:11px;letter-spacing:3px;color:rgba(255,255,255,.4);margin:16px 0 12px}
-.p-price{font-family:var(--font-d);font-size:50px;font-weight:900;color:#fff;line-height:1;margin-bottom:6px}
-.p-price sup{font-size:22px;vertical-align:top;margin-top:8px;display:inline-block;color:var(--cyan)}
-.p-period{font-family:var(--font-h);font-size:14px;color:rgba(255,255,255,.4);margin-bottom:32px}
-.p-features{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:32px}
+.p-price{font-family:var(--font-d);font-size:48px;font-weight:900;color:#fff;line-height:1;margin-bottom:6px}
+.p-price sup{font-size:20px;vertical-align:top;margin-top:8px;display:inline-block;color:var(--cyan)}
+.p-period{font-family:var(--font-h);font-size:14px;color:rgba(255,255,255,.4);margin-bottom:28px}
+.p-features{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:28px}
 .p-features li{font-family:var(--font-h);font-size:14px;color:rgba(255,255,255,.7);display:flex;gap:10px;align-items:flex-start}
 .p-features li::before{content:'>';color:var(--green);flex-shrink:0;font-weight:700}
 .p-features li.no{opacity:.3}
 .p-features li.no::before{content:'x';color:rgba(255,255,255,.3)}
-.faq-inner{max-width:760px;margin:0 auto;padding:130px 48px}
-.faq-list{display:flex;flex-direction:column;gap:2px;margin-top:68px}
+.faq-inner{max-width:760px;margin:0 auto;padding:120px 48px}
+.faq-list{display:flex;flex-direction:column;gap:2px;margin-top:64px}
 .f-item{border:1px solid rgba(255,255,255,.07);background:rgba(6,18,50,.4);backdrop-filter:blur(8px);overflow:hidden;transition:border-color .3s}
 .f-item.open{border-color:rgba(0,245,255,.3)}
-.f-q{padding:24px 28px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;gap:16px;font-family:var(--font-h);font-size:17px;font-weight:600;color:#fff;transition:color .3s}
+.f-q{padding:22px 26px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;gap:16px;font-family:var(--font-h);font-size:16px;font-weight:600;color:#fff;transition:color .3s}
 .f-item.open .f-q{color:var(--cyan)}
-.f-icon{width:28px;height:28px;flex-shrink:0;border:1px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1;transition:all .4s}
+.f-icon{width:26px;height:26px;flex-shrink:0;border:1px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1;transition:all .4s}
 .f-item.open .f-icon{transform:rotate(45deg);border-color:var(--cyan);color:var(--cyan);background:rgba(0,245,255,.08)}
 .f-a{max-height:0;overflow:hidden;font-family:var(--font-h);font-size:15px;line-height:1.8;color:rgba(255,255,255,.55);transition:max-height .45s,padding .45s}
-.f-item.open .f-a{max-height:280px;padding:0 28px 24px}
-#cta{padding:130px 48px;text-align:center;position:relative;overflow:hidden}
+.f-item.open .f-a{max-height:300px;padding:0 26px 22px}
+#cta{padding:120px 48px;text-align:center;position:relative;overflow:hidden}
 .cta-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,245,255,.09) 0%,rgba(255,45,155,.04) 50%,transparent 70%)}
-.cta-h2{font-family:var(--font-d);font-size:clamp(30px,6vw,72px);font-weight:900;line-height:1.05;margin-bottom:20px;position:relative;z-index:1;color:#fff}
+.cta-h2{font-family:var(--font-d);font-size:clamp(28px,6vw,70px);font-weight:900;line-height:1.05;margin-bottom:20px;position:relative;z-index:1;color:#fff}
 .cta-h2 .line-a{color:var(--cyan);display:block;text-shadow:0 0 30px rgba(0,245,255,.4)}
 .cta-h2 .line-b{color:var(--pink);display:block;text-shadow:0 0 30px rgba(255,45,155,.4)}
-.cta-sub{font-family:var(--font-h);font-size:19px;color:rgba(255,255,255,.55);max-width:500px;margin:0 auto 48px;line-height:1.7;position:relative;z-index:1}
+.cta-sub{font-family:var(--font-h);font-size:19px;color:rgba(255,255,255,.55);max-width:500px;margin:0 auto 44px;line-height:1.7;position:relative;z-index:1}
 .cta-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
-footer{border-top:1px solid rgba(255,255,255,.06);padding:68px 48px 32px;position:relative;z-index:1}
-.ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:52px;max-width:1380px;margin:0 auto 52px}
-@media(max-width:900px){.ft-grid{grid-template-columns:1fr 1fr;gap:36px}}
+footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;position:relative;z-index:1}
+.ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;max-width:1380px;margin:0 auto 48px}
+@media(max-width:900px){.ft-grid{grid-template-columns:1fr 1fr;gap:32px}}
 @media(max-width:560px){.ft-grid{grid-template-columns:1fr}}
-.ft-logo{font-family:var(--font-d);font-size:24px;font-weight:900;letter-spacing:5px;color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,.5);margin-bottom:14px;display:block}
-.ft-about{font-family:var(--font-h);font-size:14px;color:rgba(255,255,255,.4);line-height:1.8;max-width:260px;margin-bottom:24px}
+.ft-logo-img{height:80px;width:auto;margin-bottom:16px;filter:drop-shadow(0 0 12px rgba(0,245,255,.4))}
+.ft-about{font-family:var(--font-h);font-size:14px;color:rgba(255,255,255,.4);line-height:1.8;max-width:260px;margin-bottom:22px}
 .ft-socials{display:flex;gap:10px}
 .ft-soc{width:36px;height:36px;border:1px solid rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;font-family:var(--font-m);font-size:12px;color:rgba(255,255,255,.5);transition:all .3s}
 .ft-soc:hover{border-color:var(--cyan);color:var(--cyan);background:rgba(0,245,255,.08)}
-.ft-col-title{font-family:var(--font-d);font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#fff;margin-bottom:20px}
+.ft-col-title{font-family:var(--font-d);font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#fff;margin-bottom:18px}
 .ft-links{list-style:none;display:flex;flex-direction:column;gap:10px}
 .ft-links a{font-family:var(--font-h);font-size:14px;color:rgba(255,255,255,.4);transition:color .3s}
 .ft-links a:hover{color:var(--cyan)}
-.ft-bottom{border-top:1px solid rgba(255,255,255,.06);padding-top:26px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;max-width:1380px;margin:0 auto}
+.ft-bottom{border-top:1px solid rgba(255,255,255,.06);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;max-width:1380px;margin:0 auto}
 .ft-copy{font-family:var(--font-m);font-size:11px;color:rgba(255,255,255,.3)}
 .ft-copy a{color:var(--cyan)}
 .ft-legal{display:flex;gap:20px}
@@ -216,7 +221,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:68px 48px 32px;positio
 .rv{opacity:0;transform:translateY(32px);transition:opacity .75s,transform .75s}
 .rv.on{opacity:1;transform:translateY(0)}
 .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
-@media(max-width:768px){.sec-wrap{padding:80px 22px}#why,#testimonials,#cta,#work{padding:80px 22px}.faq-inner{padding:80px 22px}footer{padding:56px 22px 28px}.hero-stats{gap:28px}.proc-step{grid-template-columns:58px 1fr;gap:18px}.proc-num{width:58px;height:58px;font-size:16px}.proc-step::after{left:28px;top:58px}}
+@media(max-width:768px){.sec-wrap{padding:80px 22px}#why,#testimonials,#cta,#work{padding:80px 22px}.faq-inner{padding:80px 22px}footer{padding:52px 22px 28px}.hero-stats{gap:24px}.proc-step{grid-template-columns:56px 1fr;gap:16px}.proc-num{width:56px;height:56px;font-size:15px}.proc-step::after{left:27px;top:56px}.hero-logo img{height:130px}}
 </style>
 </head>
 <body>
@@ -224,7 +229,10 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:68px 48px 32px;positio
 <div id="cur-ring"></div>
 <canvas id="bgcanvas"></canvas>
 <nav id="nav">
-  <div class="nav-logo">O.R.K.D.</div>
+  <div class="nav-logo">
+    <img src="logo.png" alt="ORKD CORP" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+    <span style="display:none;font-family:'Orbitron',sans-serif;font-size:18px;font-weight:900;letter-spacing:4px;color:var(--cyan)">O.R.K.D.</span>
+  </div>
   <ul class="nav-links">
     <li><a href="#services">Services</a></li>
     <li><a href="#work">Work</a></li>
@@ -232,7 +240,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:68px 48px 32px;positio
     <li><a href="#pricing">Pricing</a></li>
     <li><a href="#faq">FAQ</a></li>
   </ul>
-  <a href="#cta" class="nav-btn">Get Started</a>
+  <a href="mailto:info@orkdcorp.com" class="nav-btn">Get Started</a>
   <button class="hbg" id="hbg"><span></span><span></span><span></span></button>
 </nav>
 <div class="mob-menu" id="mob">
@@ -241,21 +249,26 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:68px 48px 32px;positio
   <a href="#why" onclick="closeMob()">Why Us</a>
   <a href="#pricing" onclick="closeMob()">Pricing</a>
   <a href="#faq" onclick="closeMob()">FAQ</a>
-  <a href="#cta" onclick="closeMob()" style="color:var(--cyan)">Get Started</a>
+  <a href="mailto:info@orkdcorp.com" onclick="closeMob()" style="color:var(--cyan)">Get Started</a>
 </div>
 <section id="hero">
-  <div class="hero-glow g1"></div><div class="hero-glow g2"></div>
-  <div class="hero-glow g3"></div><div class="hero-glow g4"></div>
+  <div class="hero-glow g1"></div>
+  <div class="hero-glow g2"></div>
+  <div class="hero-glow g3"></div>
+  <div class="hero-glow g4"></div>
+  <div class="hero-logo">
+    <img src="logo.png" alt="ORKD CORP Logo" onerror="this.style.display='none'">
+  </div>
   <div class="hero-badge">* Optimized &bull; Responsive &bull; Kinetic &bull; Design</div>
   <h1 class="hero-h1">
     <span class="h1-line1">BRANDS THAT</span>
     <span class="h1-line2">DOMINATE.</span>
     <span class="h1-sub">O.R.K.D. CORP -- www.orkdcorp.com</span>
   </h1>
-  <p class="hero-p">ORKD CORP transforms businesses through <strong>bold branding</strong>, precision design, and cutting-edge digital experiences that command attention and convert.</p>
+  <p class="hero-p">ORKD CORP transforms businesses through <strong>bold branding</strong>, precision design, full-stack development, and grant writing that opens doors and drives results.</p>
   <div class="hero-btns">
-    <a href="#cta" class="btn-glow"><span>Start Your Project</span></a>
-    <a href="#work" class="btn-outline">View Our Work</a>
+    <a href="mailto:info@orkdcorp.com" class="btn-glow"><span>Start Your Project</span></a>
+    <a href="#work" class="btn-outline">View Our Work &rarr;</a>
   </div>
   <div class="hero-stats">
     <div><span class="stat-n">200+</span><span class="stat-l">Brands Transformed</span></div>
@@ -274,19 +287,21 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:68px 48px 32px;positio
     <div class="tick-item"><div class="tick-dot"></div>App Development</div>
     <div class="tick-item"><div class="tick-dot"></div>Web Design</div>
     <div class="tick-item"><div class="tick-dot"></div>Corporate Rebranding</div>
+    <div class="tick-item"><div class="tick-dot"></div>Grant Writing</div>
     <div class="tick-item"><div class="tick-dot"></div>UI/UX Design</div>
+    <div class="tick-item"><div class="tick-dot"></div>Full Stack Development</div>
+    <div class="tick-item"><div class="tick-dot"></div>501c3 Strategy</div>
     <div class="tick-item"><div class="tick-dot"></div>Motion Graphics</div>
-    <div class="tick-item"><div class="tick-dot"></div>Digital Strategy</div>
-    <div class="tick-item"><div class="tick-dot"></div>Small Business Branding</div>
     <div class="tick-item"><div class="tick-dot"></div>Brand Identity</div>
     <div class="tick-item"><div class="tick-dot"></div>Logo Design</div>
     <div class="tick-item"><div class="tick-dot"></div>App Development</div>
     <div class="tick-item"><div class="tick-dot"></div>Web Design</div>
     <div class="tick-item"><div class="tick-dot"></div>Corporate Rebranding</div>
+    <div class="tick-item"><div class="tick-dot"></div>Grant Writing</div>
     <div class="tick-item"><div class="tick-dot"></div>UI/UX Design</div>
+    <div class="tick-item"><div class="tick-dot"></div>Full Stack Development</div>
+    <div class="tick-item"><div class="tick-dot"></div>501c3 Strategy</div>
     <div class="tick-item"><div class="tick-dot"></div>Motion Graphics</div>
-    <div class="tick-item"><div class="tick-dot"></div>Digital Strategy</div>
-    <div class="tick-item"><div class="tick-dot"></div>Small Business Branding</div>
   </div>
 </div>
 <div class="sec-wrap" id="services">
@@ -295,11 +310,14 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:68px 48px 32px;positio
   <p class="sec-p rv d2">Every deliverable is custom-crafted. No templates. No shortcuts. Pure power.</p>
   <div class="svc-grid">
     <div class="svc-card rv" style="--ac:var(--cyan)"><span class="svc-num">01</span><span class="svc-icon">&#9672;</span><div class="svc-bar"></div><h3 class="svc-title">Brand Identity &amp; Logo Design</h3><p class="svc-desc">From concept to final asset. We build brand systems that own a room. Corporate, startup, or rebrand. We make you unforgettable.</p><div class="svc-tags"><span class="svc-tag">Logo Systems</span><span class="svc-tag">Brand Guidelines</span><span class="svc-tag">Visual Identity</span></div></div>
-    <div class="svc-card rv d1" style="--ac:var(--pink)"><span class="svc-num">02</span><span class="svc-icon">&#11041;</span><div class="svc-bar"></div><h3 class="svc-title">Corporate Rebranding</h3><p class="svc-desc">Your brand is your first impression and your last chance. We audit, rebuild, and relaunch with surgical precision and bold vision.</p><div class="svc-tags"><span class="svc-tag">Brand Audit</span><span class="svc-tag">Strategy</span><span class="svc-tag">Rollout</span></div></div>
+    <div class="svc-card rv d1" style="--ac:var(--pink)"><span class="svc-num">02</span><span class="svc-icon">&#11041;</span><div class="svc-bar"></div><h3 class="svc-title">Corporate Rebranding</h3><p class="svc-desc">Your brand is your first impression and your last chance. We audit, rebuild, and relaunch with surgical precision and bold vision.</p><div class="svc-tags"><span class="svc-tag">Brand Audit</span><span class="svc-tag">Strategy</span><span class="svc-tag">Full Rollout</span></div></div>
     <div class="svc-card rv d2" style="--ac:var(--green)"><span class="svc-num">03</span><span class="svc-icon">&#11039;</span><div class="svc-bar"></div><h3 class="svc-title">App Development</h3><p class="svc-desc">Instant functionality. Cross-platform. Pixel-perfect. We build apps that people actually use from MVP to full-scale launch.</p><div class="svc-tags"><span class="svc-tag">iOS &amp; Android</span><span class="svc-tag">Web Apps</span><span class="svc-tag">PWA</span></div></div>
-    <div class="svc-card rv d1" style="--ac:var(--yellow)"><span class="svc-num">04</span><span class="svc-icon">&#9673;</span><div class="svc-bar"></div><h3 class="svc-title">Web Design &amp; Development</h3><p class="svc-desc">High-performance websites engineered for conversion. Every animation, every interaction designed with purpose and built for speed.</p><div class="svc-tags"><span class="svc-tag">Responsive</span><span class="svc-tag">SEO-Ready</span><span class="svc-tag">CMS</span></div></div>
+    <div class="svc-card rv d1" style="--ac:var(--yellow)"><span class="svc-num">04</span><span class="svc-icon">&#9673;</span><div class="svc-bar"></div><h3 class="svc-title">Full Stack Web Development</h3><p class="svc-desc">Front-end to back-end. Databases to deployment. We engineer high-performance websites and web applications built to scale and convert.</p><div class="svc-tags"><span class="svc-tag">React</span><span class="svc-tag">Node.js</span><span class="svc-tag">API Integration</span></div></div>
     <div class="svc-card rv d2" style="--ac:var(--purple)"><span class="svc-num">05</span><span class="svc-icon">&#9635;</span><div class="svc-bar"></div><h3 class="svc-title">UI/UX Design</h3><p class="svc-desc">User interfaces that feel inevitable. Intuitive flows, delightful micro-interactions, and experiences that users remember and return to.</p><div class="svc-tags"><span class="svc-tag">Wireframes</span><span class="svc-tag">Prototyping</span><span class="svc-tag">User Testing</span></div></div>
     <div class="svc-card rv d3" style="--ac:var(--orange)"><span class="svc-num">06</span><span class="svc-icon">&#11040;</span><div class="svc-bar"></div><h3 class="svc-title">Motion &amp; Animation</h3><p class="svc-desc">Kinetic design that breathes life into your brand. Logo animations, explainer videos, scroll-triggered effects. Pure visual power.</p><div class="svc-tags"><span class="svc-tag">After Effects</span><span class="svc-tag">3D Motion</span><span class="svc-tag">Web Animation</span></div></div>
+    <div class="svc-card rv d1" style="--ac:var(--cyan)"><span class="svc-num">07</span><span class="svc-icon">&#128196;</span><div class="svc-bar"></div><h3 class="svc-title">Grant Writing — Corporate</h3><p class="svc-desc">Compelling research-backed grant proposals that win funding. We write for corporate foundations, government contracts, and private grants.</p><div class="svc-tags"><span class="svc-tag">RFP Response</span><span class="svc-tag">Federal Grants</span><span class="svc-tag">Foundation Grants</span></div></div>
+    <div class="svc-card rv d2" style="--ac:var(--green)"><span class="svc-num">08</span><span class="svc-icon">&#10052;</span><div class="svc-bar"></div><h3 class="svc-title">Grant Writing — 501(c)(3)</h3><p class="svc-desc">Helping nonprofits secure the funding they deserve. From needs assessments to final reporting we handle the full grant lifecycle.</p><div class="svc-tags"><span class="svc-tag">Nonprofit Strategy</span><span class="svc-tag">Impact Reports</span><span class="svc-tag">Compliance</span></div></div>
+    <div class="svc-card rv d3" style="--ac:var(--pink)"><span class="svc-num">09</span><span class="svc-icon">&#127775;</span><div class="svc-bar"></div><h3 class="svc-title">Digital Strategy &amp; Consulting</h3><p class="svc-desc">Blueprint your brand's full digital presence. From SEO to social to paid ads we build the roadmap and help you execute with precision.</p><div class="svc-tags"><span class="svc-tag">SEO</span><span class="svc-tag">Social Strategy</span><span class="svc-tag">Analytics</span></div></div>
   </div>
 </div>
 <section id="why">
@@ -308,16 +326,16 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:68px 48px 32px;positio
       <div class="w-ring wr1"><div class="w-dot" style="background:var(--cyan)"></div></div>
       <div class="w-ring wr2"><div class="w-dot" style="background:var(--pink)"></div></div>
       <div class="w-ring wr3"><div class="w-dot" style="background:var(--green)"></div></div>
-      <div class="why-center">ORKD<small>CORP</small></div>
+      <div class="why-center">ORKD<large>CORP</large></div>
     </div>
     <div>
       <div class="sec-label rv">Why Choose Us</div>
       <h2 class="sec-h2 rv d1">Built Different.<br>Built to Win.</h2>
       <div class="why-list">
         <div class="why-feat rv d1" style="--fc:var(--cyan)"><div class="feat-ico">&#9889;</div><div><div class="feat-title">SPEED WITHOUT COMPROMISE</div><div class="feat-desc">72-hour delivery on logos. 2-week turnaround on full brand systems. Fast does not mean sloppy.</div></div></div>
-        <div class="why-feat rv d2" style="--fc:var(--pink)"><div class="feat-ico">&#9672;</div><div><div class="feat-title">CUSTOM. EVERY TIME.</div><div class="feat-desc">Zero templates. Every design is built from your brief, your audience, and your ambition. Exclusive to you.</div></div></div>
+        <div class="why-feat rv d2" style="--fc:var(--pink)"><div class="feat-ico">&#9672;</div><div><div class="feat-title">CUSTOM. EVERY TIME.</div><div class="feat-desc">Zero templates. Every design built from your brief, your audience, and your ambition.</div></div></div>
         <div class="why-feat rv d3" style="--fc:var(--green)"><div class="feat-ico">&#9635;</div><div><div class="feat-title">BOLD BY DEFAULT</div><div class="feat-desc">We do not do safe. We do powerful. Every project commands attention in a crowded market.</div></div></div>
-        <div class="why-feat rv d4" style="--fc:var(--yellow)"><div class="feat-ico">&#11041;</div><div><div class="feat-title">PROVEN PROCESS</div><div class="feat-desc">200+ brands. 12+ years. A structured creative process that delivers the right result the first time.</div></div></div>
+        <div class="why-feat rv d4" style="--fc:var(--yellow)"><div class="feat-ico">&#128196;</div><div><div class="feat-title">GRANT WRITING EXPERTS</div><div class="feat-desc">Proven track record securing funding for corporations and nonprofits. We write grants that get funded.</div></div></div>
       </div>
     </div>
   </div>
@@ -333,69 +351,144 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:68px 48px 32px;positio
   </div>
 </div>
 <section id="work">
-  <div class="work-hd"><div class="sec-label rv">Portfolio</div><h2 class="sec-h2 rv d1">Work That Speaks for Itself</h2></div>
-  <div class="work-grid">
-    <div class="w-item wi1 rv"><div class="w-ph" style="background:linear-gradient(135deg,rgba(0,245,255,.12),rgba(155,48,255,.1))">&#9672;</div><div class="w-ov"><span class="w-cat">Corporate Rebrand</span><div class="w-title">NexaTech Global Identity</div></div><div class="w-arr">&rarr;</div></div>
-    <div class="w-item wi2 rv d1"><div class="w-ph" style="background:linear-gradient(135deg,rgba(255,45,155,.14),rgba(155,48,255,.1))">&#11041;</div><div class="w-ov"><span class="w-cat">Logo Design</span><div class="w-title">Apex Ventures Brand Mark</div></div><div class="w-arr">&rarr;</div></div>
-    <div class="w-item wi3 rv d2"><div class="w-ph" style="background:linear-gradient(135deg,rgba(57,255,20,.12),rgba(0,245,255,.08))">&#11039;</div><div class="w-ov"><span class="w-cat">App Design</span><div class="w-title">PulseFit Mobile App</div></div><div class="w-arr">&rarr;</div></div>
-    <div class="w-item wi4 rv d3"><div class="w-ph" style="background:linear-gradient(135deg,rgba(255,214,0,.12),rgba(255,107,26,.08))">&#9673;</div><div class="w-ov"><span class="w-cat">Web Design</span><div class="w-title">Solar Dynamics Website</div></div><div class="w-arr">&rarr;</div></div>
-    <div class="w-item wi5 rv d4"><div class="w-ph" style="background:linear-gradient(135deg,rgba(255,45,155,.12),rgba(255,107,26,.08))">&#9635;</div><div class="w-ov"><span class="w-cat">Brand System</span><div class="w-title">Luminary Hospitality Group</div></div><div class="w-arr">&rarr;</div></div>
+  <div class="work-hd">
+    <div class="sec-label rv">Portfolio</div>
+    <h2 class="sec-h2 rv d1">Work That Speaks for Itself</h2>
+    <div class="portfolio-filter rv d2">
+      <button class="pf-btn active" onclick="filterWork('all',this)">All Work</button>
+      <button class="pf-btn" onclick="filterWork('brand',this)">Branding</button>
+      <button class="pf-btn" onclick="filterWork('web',this)">Web</button>
+      <button class="pf-btn" onclick="filterWork('app',this)">Apps</button>
+      <button class="pf-btn" onclick="filterWork('grant',this)">Grant Writing</button>
+    </div>
+  </div>
+  <div class="work-grid" id="workGrid">
+    <div class="w-item rv" data-cat="brand"><img src="https://images.unsplash.com/photo-1634942537034-2531766767d1?w=600&q=80" alt="Brand Identity"><div class="w-ov"><span class="w-cat">Brand Identity</span><div class="w-title">Apex Financial Group</div><div class="w-desc">Complete brand overhaul — logo, guidelines, collateral</div></div><div class="w-arr">&rarr;</div></div>
+    <div class="w-item rv d1" data-cat="web"><img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&q=80" alt="Web Design"><div class="w-ov"><span class="w-cat">Web Design</span><div class="w-title">Luminary Real Estate</div><div class="w-desc">High-conversion property platform with custom CMS</div></div><div class="w-arr">&rarr;</div></div>
+    <div class="w-item rv d2" data-cat="app"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80" alt="App Development"><div class="w-ov"><span class="w-cat">App Development</span><div class="w-title">PulseFit Health App</div><div class="w-desc">iOS &amp; Android fitness tracking with AI coaching</div></div><div class="w-arr">&rarr;</div></div>
+    <div class="w-item rv d1" data-cat="brand"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&q=80" alt="Corporate Rebrand"><div class="w-ov"><span class="w-cat">Corporate Rebrand</span><div class="w-title">NexaTech Solutions</div><div class="w-desc">Full corporate identity system for 200-person tech firm</div></div><div class="w-arr">&rarr;</div></div>
+    <div class="w-item rv d2" data-cat="grant"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=80" alt="Grant Writing"><div class="w-ov"><span class="w-cat">Grant Writing</span><div class="w-title">Horizon Youth Foundation</div><div class="w-desc">$2.4M federal grant secured for nonprofit expansion</div></div><div class="w-arr">&rarr;</div></div>
+    <div class="w-item rv d3" data-cat="web"><img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=600&q=80" alt="UI/UX Design"><div class="w-ov"><span class="w-cat">UI/UX Design</span><div class="w-title">ClearPath Dashboard</div><div class="w-desc">SaaS analytics platform — full UX research to launch</div></div><div class="w-arr">&rarr;</div></div>
+    <div class="w-item rv" data-cat="brand"><img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&q=80" alt="Logo Design"><div class="w-ov"><span class="w-cat">Logo Design</span><div class="w-title">Solstice Hospitality</div><div class="w-desc">Luxury hotel brand mark and full identity system</div></div><div class="w-arr">&rarr;</div></div>
+    <div class="w-item rv d1" data-cat="app"><img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&q=80" alt="Mobile App"><div class="w-ov"><span class="w-cat">App Development</span><div class="w-title">DeliverNow Platform</div><div class="w-desc">On-demand delivery app — 50K users in first 90 days</div></div><div class="w-arr">&rarr;</div></div>
+    <div class="w-item rv d2" data-cat="grant"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600&q=80" alt="Corporate Grant"><div class="w-ov"><span class="w-cat">Corporate Grant</span><div class="w-title">BuildRight Construction</div><div class="w-desc">$850K workforce development grant — 100% funded</div></div><div class="w-arr">&rarr;</div></div>
+  </div>
+  <div class="view-more-wrap rv">
+    <a href="mailto:info@orkdcorp.com" class="btn-outline">See All Projects &rarr;</a>
   </div>
 </section>
 <section id="testimonials">
   <div class="test-inner">
-    <div class="sec-label rv">Social Proof</div>
-    <h2 class="sec-h2 rv d1">Clients Who Trust the Process</h2>
+    <div class="sec-label rv">200+ Happy Clients</div>
+    <h2 class="sec-h2 rv d1">Real Clients.<br>Real Results.</h2>
     <div class="test-grid">
-      <div class="t-card rv"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">ORKD did not just redesign our logo. They repositioned our entire company. We closed our biggest deal six weeks after launch. The new brand opened doors we did not know existed.</p><div class="t-auth"><div class="t-av">MR</div><div><div class="t-name">Marcus Reynolds</div><div class="t-role">CEO, Reynolds Capital Group</div></div></div></div>
-      <div class="t-card rv d1"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">I gave them our brief on Monday. We had a logo concept by Wednesday that was better than anything I imagined. The speed is insane. The quality is even more insane.</p><div class="t-auth"><div class="t-av">JT</div><div><div class="t-name">Jordan Torres</div><div class="t-role">Founder, Apex Health Solutions</div></div></div></div>
-      <div class="t-card rv d2"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Our app went from concept to launch in 8 weeks. Flawless UX, zero crashes on launch day, and our retention metrics are 40% above industry average. ORKD is the real deal.</p><div class="t-auth"><div class="t-av">AP</div><div><div class="t-name">Alicia Park</div><div class="t-role">CTO, NovaTech Platforms</div></div></div></div>
+      <div class="t-card rv"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">ORKD repositioned our entire company. We closed our biggest deal six weeks after launch. The new brand opened doors we did not know existed.</p><div class="t-auth"><div class="t-av">MR</div><div><div class="t-name">Marcus Reynolds</div><div class="t-role">CEO, Reynolds Capital Group</div></div></div></div>
+      <div class="t-card rv d1"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Brief on Monday, logo concept by Wednesday. Better than anything I imagined. The speed is insane. The quality is even more insane.</p><div class="t-auth"><div class="t-av">JT</div><div><div class="t-name">Jordan Torres</div><div class="t-role">Founder, Apex Health Solutions</div></div></div></div>
+      <div class="t-card rv d2"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">App from concept to launch in 8 weeks. Flawless UX, zero crashes, retention metrics 40% above industry average. ORKD is the real deal.</p><div class="t-auth"><div class="t-av">AP</div><div><div class="t-name">Alicia Park</div><div class="t-role">CTO, NovaTech Platforms</div></div></div></div>
+      <div class="t-card rv d1"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">ORKD wrote our federal grant proposal and we secured $2.4 million in funding. Their writing is precise, compelling, and gets results.</p><div class="t-auth"><div class="t-av">DW</div><div><div class="t-name">Dr. Diane Williams</div><div class="t-role">Executive Director, Horizon Youth Foundation</div></div></div></div>
+      <div class="t-card rv d2"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Our website traffic tripled in 60 days after ORKD rebuilt our digital presence. The ROI speaks for itself.</p><div class="t-auth"><div class="t-av">KB</div><div><div class="t-name">Kevin Brooks</div><div class="t-role">CMO, Luminary Real Estate</div></div></div></div>
+      <div class="t-card rv d3"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">They redesigned our entire nonprofit brand in two weeks. Donors noticed immediately. Our annual giving increased 35% that year.</p><div class="t-auth"><div class="t-av">TS</div><div><div class="t-name">Tamara Scott</div><div class="t-role">Director, Community First Initiative</div></div></div></div>
+    </div>
+    <div class="test-more-wrap">
+      <button class="btn-outline" onclick="toggleTestimonials(this)">Show More Client Reviews (more) &#9660;</button>
+      <div class="test-dropdown" id="testMore">
+        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">ORKD built our e-commerce platform from scratch. Sales went from $0 to $180K in the first quarter post-launch.</p><div class="t-auth"><div class="t-av">RL</div><div><div class="t-name">Rachel Lee</div><div class="t-role">Founder, Luxe Beauty Co.</div></div></div></div>
+        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Professional, fast, and absolutely brilliant. They understood our vision better than we did and executed flawlessly.</p><div class="t-auth"><div class="t-av">CM</div><div><div class="t-name">Carlos Martinez</div><div class="t-role">CEO, BuildRight Construction</div></div></div></div>
+        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">The grant proposal ORKD wrote secured us $850K for workforce development. Absolutely life-changing for our company.</p><div class="t-auth"><div class="t-av">PJ</div><div><div class="t-name">Patricia Johnson</div><div class="t-role">VP Operations, BuildRight</div></div></div></div>
+        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Our rebrand was overdue by years. ORKD made the process painless and the result was beyond what we envisioned.</p><div class="t-auth"><div class="t-av">SW</div><div><div class="t-name">Samuel Wright</div><div class="t-role">President, Wright &amp; Associates Law</div></div></div></div>
+        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Every single deliverable came in on time and above expectations. I have never worked with a more professional team.</p><div class="t-auth"><div class="t-av">AH</div><div><div class="t-name">Amanda Hayes</div><div class="t-role">Marketing Director, SolarEdge Tech</div></div></div></div>
+        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">ORKD designed our app UI and it won a regional design award. Our users constantly compliment how intuitive it feels.</p><div class="t-auth"><div class="t-av">NP</div><div><div class="t-name">Nathan Price</div><div class="t-role">CTO, ClearPath Analytics</div></div></div></div>
+        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">As a 501c3 we needed a brand that communicated trust and impact. ORKD nailed it on the first concept round.</p><div class="t-auth"><div class="t-av">LG</div><div><div class="t-name">Linda Green</div><div class="t-role">Executive Director, Hope Rising</div></div></div></div>
+        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Hired ORKD for logo design and ended up getting a full brand system that transformed how people perceive us.</p><div class="t-auth"><div class="t-av">BT</div><div><div class="t-name">Bryan Thompson</div><div class="t-role">Owner, Thompson Financial</div></div></div></div>
+        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">The website ORKD built loads in under 2 seconds, ranks on page one, and converts at 8%. Incredible work.</p><div class="t-auth"><div class="t-av">JM</div><div><div class="t-name">Jennifer Mills</div><div class="t-role">CEO, MillsPro Consulting</div></div></div></div>
+        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">ORKD wrote 3 grant proposals for us. All 3 were funded. That kind of track record speaks for itself.</p><div class="t-auth"><div class="t-av">RD</div><div><div class="t-name">Rev. Doris Martin</div><div class="t-role">Pastor, New Life Community Church</div></div></div></div>
+        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Launching a startup is stressful. ORKD made the brand and website the easiest part of the whole process.</p><div class="t-auth"><div class="t-av">EK</div><div><div class="t-name">Elena Kim</div><div class="t-role">Founder, KimTech Ventures</div></div></div></div>
+        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">We rebranded with ORKD after 15 years in business. Best decision we ever made. Revenue up 22% the following year.</p><div class="t-auth"><div class="t-av">GF</div><div><div class="t-name">Gary Foster</div><div class="t-role">CEO, Foster &amp; Sons Manufacturing</div></div></div></div>
+      </div>
     </div>
   </div>
 </section>
 <div class="sec-wrap" id="pricing">
   <div class="sec-label rv">Investment</div>
-  <h2 class="sec-h2 rv d1">Transparent Pricing. Exclusive Results.</h2>
-  <p class="sec-p rv d2">Every tier includes direct access to our senior design team. No juniors. No outsourcing.</p>
+  <h2 class="sec-h2 rv d1">Transparent Pricing.<br>Exclusive Results.</h2>
+  <p class="sec-p rv d2">Every tier includes direct access to our senior team. No juniors. No outsourcing.</p>
   <div class="price-grid">
-    <div class="p-card rv"><div class="p-tier">Starter</div><div class="p-price"><sup>$</sup>997</div><div class="p-period">one-time project</div><ul class="p-features"><li>Logo design (3 concepts)</li><li>Brand color palette</li><li>Typography selection</li><li>All source files</li><li>2 revision rounds</li><li class="no">Brand guidelines</li><li class="no">App development</li><li class="no">Web design</li></ul><a href="#cta" class="btn-outline" style="display:block;text-align:center">Start Project</a></div>
-    <div class="p-card feat rv d1"><div class="p-badge">MOST POPULAR</div><div class="p-tier">Pro Brand</div><div class="p-price"><sup>$</sup>3,997</div><div class="p-period">complete brand system</div><ul class="p-features"><li>Full logo system (5 concepts)</li><li>Complete brand guidelines</li><li>Web design (5 pages)</li><li>Social media kit</li><li>Stationery design</li><li>Unlimited revisions</li><li>30-day support</li><li class="no">App development</li></ul><a href="#cta" class="btn-glow" style="display:block;text-align:center"><span>Get Started Now</span></a></div>
-    <div class="p-card rv d2"><div class="p-tier">Enterprise</div><div class="p-price"><sup>$</sup>9,997</div><div class="p-period">full digital presence</div><ul class="p-features"><li>Everything in Pro Brand</li><li>Custom web development</li><li>Mobile app (iOS + Android)</li><li>Motion &amp; animation package</li><li>SEO foundation setup</li><li>Unlimited revisions</li><li>90-day dedicated support</li><li>Quarterly brand review</li></ul><a href="#cta" class="btn-outline" style="display:block;text-align:center">Contact Us</a></div>
+    <div class="p-card rv"><div class="p-tier">Starter</div><div class="p-price"><sup>$</sup>997</div><div class="p-period">one-time project</div><ul class="p-features"><li>Logo design (3 concepts)</li><li>Brand color palette</li><li>Typography selection</li><li>All source files</li><li>2 revision rounds</li><li class="no">Brand guidelines</li><li class="no">App development</li><li class="no">Grant writing</li></ul><a href="mailto:info@orkdcorp.com" class="btn-outline" style="display:block;text-align:center">Start Project &rarr;</a></div>
+    <div class="p-card feat rv d1"><div class="p-badge">MOST POPULAR</div><div class="p-tier">Pro Brand</div><div class="p-price"><sup>$</sup>3,997</div><div class="p-period">complete brand system</div><ul class="p-features"><li>Full logo system (5 concepts)</li><li>Complete brand guidelines</li><li>Web design (5 pages)</li><li>Social media kit</li><li>Stationery design</li><li>Unlimited revisions</li><li>30-day support</li><li class="no">App development</li></ul><a href="mailto:info@orkdcorp.com" class="btn-glow" style="display:block;text-align:center"><span>Get Started Now &rarr;</span></a></div>
+    <div class="p-card rv d2"><div class="p-tier">Enterprise</div><div class="p-price"><sup>$</sup>9,997</div><div class="p-period">full digital presence</div><ul class="p-features"><li>Everything in Pro Brand</li><li>Full stack web development</li><li>Mobile app (iOS + Android)</li><li>Grant writing package</li><li>Motion &amp; animation</li><li>Unlimited revisions</li><li>90-day dedicated support</li><li>Quarterly brand review</li></ul><a href="mailto:info@orkdcorp.com" class="btn-outline" style="display:block;text-align:center">Contact Us &rarr;</a></div>
   </div>
 </div>
 <div class="faq-inner" id="faq">
   <div class="sec-label rv">FAQ</div>
-  <h2 class="sec-h2 rv d1">Questions Answered. Doubts Eliminated.</h2>
+  <h2 class="sec-h2 rv d1">Questions Answered.<br>Doubts Eliminated.</h2>
   <div class="faq-list">
-    <div class="f-item rv"><div class="f-q">How fast can ORKD deliver a complete brand?<div class="f-icon">+</div></div><div class="f-a">Logo concepts delivered within 72 hours of brief approval. Complete brand systems take 10-14 business days. App MVPs target 8 weeks.</div></div>
-    <div class="f-item rv d1"><div class="f-q">Do I own all files and rights to my designs?<div class="f-icon">+</div></div><div class="f-a">Yes. Upon final payment you receive full IP ownership and all source files including Illustrator, Figma, PNG and SVG exports. We retain no rights.</div></div>
-    <div class="f-item rv d2"><div class="f-q">What if I do not like the initial concepts?<div class="f-icon">+</div></div><div class="f-a">Pro and Enterprise tiers include unlimited revisions. Starter includes 2 rounds. Our discovery process is thorough precisely to avoid misses.</div></div>
-    <div class="f-item rv d3"><div class="f-q">Can ORKD work with my existing brand elements?<div class="f-icon">+</div></div><div class="f-a">Yes. We offer brand evolution building on existing equity as well as full rebrands. After a brand audit we recommend the best path forward.</div></div>
-    <div class="f-item rv"><div class="f-q">Do you work with small businesses or only corporations?<div class="f-icon">+</div></div><div class="f-a">Both. Our Starter tier was built specifically for small businesses and solopreneurs who need professional branding without enterprise budgets.</div></div>
-    <div class="f-item rv d1"><div class="f-q">What industries do you specialize in?<div class="f-icon">+</div></div><div class="f-a">Tech, healthcare, real estate, hospitality, finance, retail, and professional services. Our process adapts to your industry every time.</div></div>
-    <div class="f-item rv d2"><div class="f-q">How does app development work?<div class="f-icon">+</div></div><div class="f-a">Discovery sprint, UX design, development sprints, QA, then launch. All apps include 90 days of post-launch support.</div></div>
-    <div class="f-item rv d3"><div class="f-q">How do I get started?<div class="f-icon">+</div></div><div class="f-a">Click Get Started, fill out our brief form, and we respond within 4 business hours with a project proposal. No obligation, no sales pressure.</div></div>
+    <div class="f-item rv"><div class="f-q">How fast can ORKD deliver a complete brand?<div class="f-icon">+</div></div><div class="f-a">Logo concepts within 72 hours of brief approval. Complete brand systems take 10-14 business days. App MVPs target 8 weeks. Grant proposals delivered in 5-10 business days.</div></div>
+    <div class="f-item rv d1"><div class="f-q">Do I own all files and rights to my designs?<div class="f-icon">+</div></div><div class="f-a">Yes. Upon final payment you receive full IP ownership and all source files including Illustrator, Figma, PNG and SVG exports. We retain no rights to your work.</div></div>
+    <div class="f-item rv d2"><div class="f-q">What is your grant writing success rate?<div class="f-icon">+</div></div><div class="f-a">We maintain a strong track record securing funding for both corporate and nonprofit clients. We conduct thorough research before recommending which grants to pursue so we only write for opportunities where your organization is a strong fit.</div></div>
+    <div class="f-item rv d3"><div class="f-q">Can ORKD help our 501c3 with compliance and reporting?<div class="f-icon">+</div></div><div class="f-a">Yes. We handle the full grant lifecycle including needs assessments, proposal writing, budget narratives, and post-award reporting to keep you compliant and positioned for renewal.</div></div>
+    <div class="f-item rv"><div class="f-q">Do you work with small businesses or only corporations?<div class="f-icon">+</div></div><div class="f-a">Both. Our Starter tier was built for small businesses and solopreneurs. Bold design and professional strategy are necessities for every business at every level.</div></div>
+    <div class="f-item rv d1"><div class="f-q">What does Full Stack Web Development include?<div class="f-icon">+</div></div><div class="f-a">Everything from front-end design to back-end development, database architecture, API integrations, hosting setup, and deployment. We build complete web applications not just pretty websites.</div></div>
+    <div class="f-item rv d2"><div class="f-q">How does app development work?<div class="f-icon">+</div></div><div class="f-a">Discovery sprint, UX design, development sprints, QA, then launch. All apps are cross-platform and include 90 days of post-launch support.</div></div>
+    <div class="f-item rv d3"><div class="f-q">How do I get started?<div class="f-icon">+</div></div><div class="f-a">Email us at info@orkdcorp.com or call (980) 422-1679. We respond within 4 business hours. No obligation, no sales pressure.</div></div>
   </div>
 </div>
 <section id="cta">
   <div class="cta-glow"></div>
-  <div class="hero-badge rv" style="margin-bottom:36px">Limited Slots Available This Quarter</div>
+  <div class="hero-badge rv" style="margin-bottom:32px">Limited Slots Available This Quarter</div>
   <h2 class="cta-h2 rv d1"><span class="line-a">Ready to Build</span><span class="line-b">Something Powerful?</span></h2>
-  <p class="cta-sub rv d2">Join 200+ businesses that chose to dominate their market with ORKD. Your brand transformation starts with one conversation.</p>
+  <p class="cta-sub rv d2">Join 200+ businesses that chose to dominate their market with ORKD. Your transformation starts with one conversation.</p>
   <div class="cta-btns rv d3">
-    <a href="mailto:info@orkdcorp.com" class="btn-glow"><span>Start My Project</span></a>
-    <a href="tel:+19804221679" class="btn-outline">Call (980) 422-1679</a>
+    <a href="mailto:info@orkdcorp.com" class="btn-glow"><span>Email Us Now</span></a>
+    <a href="tel:+19804221679" class="btn-outline">Call (980) 422-1679 &rarr;</a>
   </div>
 </section>
 <footer>
   <div class="ft-grid">
-    <div><span class="ft-logo">O.R.K.D.</span><p class="ft-about">Optimized. Responsive. Kinetic. Design. We build brands that command attention, drive conversion, and stand the test of time.</p><div class="ft-socials"><a href="#" class="ft-soc">ig</a><a href="#" class="ft-soc">in</a><a href="#" class="ft-soc">X</a><a href="#" class="ft-soc">be</a><a href="#" class="ft-soc">dr</a></div></div>
-    <div><div class="ft-col-title">Services</div><ul class="ft-links"><li><a href="#services">Brand Identity</a></li><li><a href="#services">Logo Design</a></li><li><a href="#services">Corporate Rebrand</a></li><li><a href="#services">App Development</a></li><li><a href="#services">Web Design</a></li><li><a href="#services">Motion &amp; Animation</a></li></ul></div>
-    <div><div class="ft-col-title">Company</div><ul class="ft-links"><li><a href="#why">About ORKD</a></li><li><a href="#work">Portfolio</a></li><li><a href="#process">Our Process</a></li><li><a href="#testimonials">Client Stories</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul></div>
-    <div><div class="ft-col-title">Contact</div><ul class="ft-links"><li><a href="mailto:info@orkdcorp.com">info@orkdcorp.com</a></li><li><a href="tel:+19804221679">(980) 422-1679</a></li><li><a href="https://www.orkdcorp.com">www.orkdcorp.com</a></li><li><a href="#cta">Get a Quote</a></li></ul></div>
+    <div>
+      <img src="logo.png" alt="ORKD CORP" class="ft-logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <span style="display:none;font-family:'Orbitron',sans-serif;font-size:22px;font-weight:900;letter-spacing:4px;color:var(--cyan);margin-bottom:14px;display:block">O.R.K.D.</span>
+      <p class="ft-about">Optimized. Responsive. Kinetic. Design. We build brands that command attention, drive conversion, and stand the test of time.</p>
+      <div class="ft-socials">
+        <a href="https://www.tiktok.com/@orkdshop" target="_blank" class="ft-soc">TT</a>
+        <a href="mailto:info@orkdcorp.com" class="ft-soc">@</a>
+        <a href="tel:+19804221679" class="ft-soc">&#9990;</a>
+      </div>
+    </div>
+    <div>
+      <div class="ft-col-title">Services</div>
+      <ul class="ft-links">
+        <li><a href="#services">Brand Identity</a></li>
+        <li><a href="#services">Corporate Rebrand</a></li>
+        <li><a href="#services">App Development</a></li>
+        <li><a href="#services">Full Stack Dev</a></li>
+        <li><a href="#services">UI/UX Design</a></li>
+        <li><a href="#services">Grant Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="ft-col-title">Company</div>
+      <ul class="ft-links">
+        <li><a href="#why">About ORKD</a></li>
+        <li><a href="#work">Portfolio</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#testimonials">Client Reviews</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="ft-col-title">Contact</div>
+      <ul class="ft-links">
+        <li><a href="mailto:info@orkdcorp.com">info@orkdcorp.com</a></li>
+        <li><a href="tel:+19804221679">(980) 422-1679</a></li>
+        <li><a href="https://www.orkdcorp.com">www.orkdcorp.com</a></li>
+        <li><a href="https://www.tiktok.com/@orkdshop" target="_blank">TikTok: @orkdshop</a></li>
+        <li><a href="#cta">Get a Quote</a></li>
+      </ul>
+    </div>
   </div>
   <div class="ft-bottom">
-    <p class="ft-copy">&copy; 2026 ORKD CORP. All rights reserved. | <a href="https://www.orkdcorp.com">www.orkdcorp.com</a> | (980) 422-1679</p>
+    <p class="ft-copy">&copy; 2029 ORKD CORP. All rights reserved. | <a href="https://www.orkdcorp.com">www.orkdcorp.com</a> | (980) 422-1679</p>
     <div class="ft-legal"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
   </div>
 </footer>
@@ -415,19 +508,16 @@ for(var i=0;i<150;i++)pts.push(mkPt());
 var pmx=null,pmy=null;
 document.addEventListener('mousemove',function(e){pmx=e.clientX;pmy=e.clientY;});
 var orbs=COLORS.map(function(c){return{x:Math.random()*1400,y:Math.random()*900,r:150+Math.random()*200,c:c,t:Math.random()*6.28};});
-function frame(){
-  ctx.clearRect(0,0,W,H);
-  orbs.forEach(function(o){o.t+=.007;o.x+=Math.sin(o.t*.55)*.28;o.y+=Math.cos(o.t*.4)*.28;if(o.x<0)o.x=W;if(o.x>W)o.x=0;if(o.y<0)o.y=H;if(o.y>H)o.y=0;var g=ctx.createRadialGradient(o.x,o.y,0,o.x,o.y,o.r);g.addColorStop(0,o.c+'18');g.addColorStop(1,'transparent');ctx.fillStyle=g;ctx.beginPath();ctx.arc(o.x,o.y,o.r,0,6.28);ctx.fill();});
-  for(var i=0;i<pts.length;i++){var p=pts[i];if(pmx!==null){var dx=p.x-pmx,dy=p.y-pmy,d=Math.sqrt(dx*dx+dy*dy);if(d<110){var f=(110-d)/110*.45;p.vx+=dx/d*f;p.vy+=dy/d*f;}}p.x+=p.vx;p.y+=p.vy;p.vx*=.99;p.vy*=.99;if(p.x<-10||p.x>W+10||p.y<-10||p.y>H+10){var np=mkPt();p.x=np.x;p.y=np.y;p.vx=np.vx;p.vy=np.vy;}ctx.save();ctx.globalAlpha=p.a;ctx.fillStyle=p.c;ctx.shadowBlur=5;ctx.shadowColor=p.c;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.28);ctx.fill();ctx.restore();for(var j=i+1;j<pts.length;j++){var q=pts[j],dx2=p.x-q.x,dy2=p.y-q.y,d2=Math.sqrt(dx2*dx2+dy2*dy2);if(d2<85){ctx.save();ctx.globalAlpha=(1-d2/85)*.1;ctx.strokeStyle=p.c;ctx.lineWidth=.4;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();ctx.restore();}}}
-  requestAnimationFrame(frame);
-}
+function frame(){ctx.clearRect(0,0,W,H);orbs.forEach(function(o){o.t+=.007;o.x+=Math.sin(o.t*.55)*.28;o.y+=Math.cos(o.t*.4)*.28;if(o.x<0)o.x=W;if(o.x>W)o.x=0;if(o.y<0)o.y=H;if(o.y>H)o.y=0;var g=ctx.createRadialGradient(o.x,o.y,0,o.x,o.y,o.r);g.addColorStop(0,o.c+'18');g.addColorStop(1,'transparent');ctx.fillStyle=g;ctx.beginPath();ctx.arc(o.x,o.y,o.r,0,6.28);ctx.fill();});for(var i=0;i<pts.length;i++){var p=pts[i];if(pmx!==null){var dx=p.x-pmx,dy=p.y-pmy,d=Math.sqrt(dx*dx+dy*dy);if(d<110){var f=(110-d)/110*.45;p.vx+=dx/d*f;p.vy+=dy/d*f;}}p.x+=p.vx;p.y+=p.vy;p.vx*=.99;p.vy*=.99;if(p.x<-10||p.x>W+10||p.y<-10||p.y>H+10){var np=mkPt();p.x=np.x;p.y=np.y;p.vx=np.vx;p.vy=np.vy;}ctx.save();ctx.globalAlpha=p.a;ctx.fillStyle=p.c;ctx.shadowBlur=5;ctx.shadowColor=p.c;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.28);ctx.fill();ctx.restore();for(var j=i+1;j<pts.length;j++){var q=pts[j],dx2=p.x-q.x,dy2=p.y-q.y,d2=Math.sqrt(dx2*dx2+dy2*dy2);if(d2<85){ctx.save();ctx.globalAlpha=(1-d2/85)*.1;ctx.strokeStyle=p.c;ctx.lineWidth=.4;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();ctx.restore();}}}requestAnimationFrame(frame);}
 frame();
 window.addEventListener('scroll',function(){document.getElementById('nav').classList.toggle('up',window.scrollY>70);});
 document.getElementById('hbg').addEventListener('click',function(){document.getElementById('mob').classList.toggle('show');});
 function closeMob(){document.getElementById('mob').classList.remove('show');}
 var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('on');});},{threshold:.1,rootMargin:'0px 0px -20px 0px'});
 document.querySelectorAll('.rv').forEach(function(el){obs.observe(el);});
-document.querySelectorAll('.f-q').forEach(function(q){q.addEventListener('click',function(){var item=q.parentElement,wasOpen=item.classList.contains('open');document.querySelectorAll('.f-item').forEach(function(i){i.classList.remove('open');});if(!wasOpen)item.classList.add('open');});});
+document.querySelectorAll('.f-q').forEach(function(q){q.addEventListener('click',function(){var item=q.parentElement,was=item.classList.contains('open');document.querySelectorAll('.f-item').forEach(function(i){i.classList.remove('open');});if(!was)item.classList.add('open');});});
+function filterWork(cat,btn){document.querySelectorAll('.pf-btn').forEach(function(b){b.classList.remove('active');});btn.classList.add('active');document.querySelectorAll('.w-item').forEach(function(item){if(cat==='all'||item.dataset.cat===cat){item.style.display='block';}else{item.style.display='none';}});}
+function toggleTestimonials(btn){var el=document.getElementById('testMore');el.classList.toggle('open');btn.innerHTML=el.classList.contains('open')?'Show Less &#9650;':'Show More Client Reviews (44 more) &#9660;';}
 document.addEventListener('mousemove',function(e){var xr=(e.clientX/window.innerWidth-.5)*20,yr=(e.clientY/window.innerHeight-.5)*20;document.querySelectorAll('.hero-glow').forEach(function(g,i){var f=(i+1)*.4;g.style.transform='translate('+xr*f+'px,'+yr*f+'px)';});});
 </script>
 </body>
