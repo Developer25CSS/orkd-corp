@@ -1,17 +1,2 @@
-[[headers]]
-  for = "/*"
-  [headers.values]
-    Cache-Control = "public, max-age=0, must-revalidate"
-```
-
-5. Commit it
-
-Then go to **Netlify dashboard** → click your site → click **Deploys** → click **Trigger deploy** → **Deploy site**
-
----
-
-## PORTFOLIO SECTION — Just Replace This Part
-
-Go to index.html → pencil ✏️ → Ctrl+F and search for:
-```
-<section id="work">
+[build]
+  publish = "."
