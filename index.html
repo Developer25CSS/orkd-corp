@@ -13,7 +13,7 @@
 html{scroll-behavior:smooth;overflow-x:hidden}
 :root{
   --cyan:#00f5ff;--pink:#ff2d9b;--green:#39ff14;
-  --dark violet:#9400d3;--purple:#9b30ff;--orange:#ff6b1a;
+  --violet:#4B0082;--purple:#9b30ff;--orange:#ff6b1a;
   --font-d:'Orbitron','Arial Black',sans-serif;
   --font-h:'Rajdhani','Arial',sans-serif;
   --font-m:'Space Mono','Courier New',monospace;
@@ -46,23 +46,23 @@ section{position:relative;z-index:1}
 .g1{width:500px;height:500px;background:radial-gradient(circle,rgba(0,245,255,.22),transparent 70%);top:-80px;left:-80px}
 .g2{width:420px;height:420px;background:radial-gradient(circle,rgba(255,45,155,.2),transparent 70%);bottom:-60px;right:-60px;animation-delay:-3s}
 .g3{width:320px;height:320px;background:radial-gradient(circle,rgba(155,48,255,.18),transparent 70%);top:40%;left:8%;animation-delay:-5s}
-.g4{width:260px;height:260px;background:radial-gradient(circle,rgba(57,255,20,.15),transparent 70%);top:15%;right:12%;animation-delay:-2s}
+.g4{width:260px;height:260px;background:radial-gradient(circle,rgba(75,0,130,.3),transparent 70%);top:15%;right:12%;animation-delay:-2s}
 @keyframes gfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-36px)}}
 .hero-logo{margin-bottom:32px;animation:fadein .8s ease both}
 .hero-logo img{height:180px;width:auto;margin:0 auto;filter:drop-shadow(0 0 30px rgba(0,245,255,.4)) drop-shadow(0 0 60px rgba(255,45,155,.2));animation:logopulse 4s ease-in-out infinite}
-@keyframes logopulse{0%,100%{filter:drop-shadow(0 0 30px rgba(0,245,255,.4)) drop-shadow(0 0 60px rgba(255,45,155,.2))}50%{filter:drop-shadow(0 0 50px rgba(0,245,255,.7)) drop-shadow(0 0 80px rgba(255,45,155,.4))}}
+@keyframes logopulse{0%,100%{filter:drop-shadow(0 0 30px rgba(0,245,255,.4)) drop-shadow(0 0 60px rgba(255,45,155,.2))}50%{filter:drop-shadow(0 0 50px rgba(0,245,255,.7)) drop-shadow(0 0 80px rgba(75,0,130,.5))}}
 .hero-badge{font-family:var(--font-m);font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--cyan);border:1px solid rgba(0,245,255,.45);padding:7px 22px;margin-bottom:32px;display:inline-block;position:relative;animation:fadein .8s ease .1s both}
 .hero-badge::before{content:'';position:absolute;left:-7px;top:50%;transform:translateY(-50%);width:6px;height:6px;background:var(--cyan);border-radius:50%;animation:blink 1.5s ease infinite}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
 .hero-h1{font-family:var(--font-d);font-size:clamp(32px,7vw,90px);font-weight:900;line-height:.95;margin-bottom:24px;animation:fadein .9s ease .2s both}
 .h1-line1{display:block;color:var(--cyan);text-shadow:0 0 40px rgba(0,245,255,.5)}
-.h1-line2{display:block;color:var(--dark violet);text-shadow:0 0 40px rgba(148,0,211,.5)}
+.h1-line2{display:block;color:var(--violet);text-shadow:0 0 40px rgba(75,0,130,.8)}
 .h1-sub{display:block;font-size:.38em;letter-spacing:6px;color:rgba(255,255,255,.5);margin-top:16px;font-weight:400;font-family:var(--font-m)}
 .hero-p{font-family:var(--font-h);font-size:clamp(16px,2vw,21px);color:rgba(255,255,255,.65);max-width:620px;line-height:1.75;margin-bottom:48px;animation:fadein .9s ease .3s both}
 .hero-p strong{color:var(--green);font-weight:700}
 .hero-btns{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-bottom:64px;animation:fadein .9s ease .4s both}
 .btn-glow{font-family:var(--font-d);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#000;background:linear-gradient(135deg,var(--cyan),var(--green));padding:18px 40px;border:none;cursor:pointer;clip-path:polygon(12px 0%,100% 0%,calc(100% - 12px) 100%,0% 100%);transition:all .35s;display:inline-block;position:relative;overflow:hidden}
-.btn-glow::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--pink),var(--purple));opacity:0;transition:opacity .3s}
+.btn-glow::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--pink),var(--violet));opacity:0;transition:opacity .3s}
 .btn-glow:hover{transform:translateY(-4px);color:#fff;box-shadow:0 18px 50px rgba(0,245,255,.35)}
 .btn-glow:hover::after{opacity:1}
 .btn-glow span{position:relative;z-index:1}
@@ -100,13 +100,13 @@ section{position:relative;z-index:1}
 .svc-desc{font-family:var(--font-h);font-size:14px;line-height:1.8;color:rgba(255,255,255,.5);margin-bottom:18px}
 .svc-tags{display:flex;flex-wrap:wrap;gap:6px}
 .svc-tag{font-family:var(--font-m);font-size:10px;color:var(--ac,var(--cyan));border:1px solid currentColor;padding:3px 8px;opacity:.7}
-#why{padding:120px 48px;background:linear-gradient(180deg,transparent,rgba(0,245,255,.025) 40%,rgba(255,45,155,.025) 60%,transparent)}
+#why{padding:120px 48px;background:linear-gradient(180deg,transparent,rgba(75,0,130,.06) 40%,rgba(255,45,155,.03) 60%,transparent)}
 .why-inner{max-width:1380px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
 @media(max-width:900px){.why-inner{grid-template-columns:1fr}}
 .why-vis{position:relative;aspect-ratio:1;max-width:420px;margin:0 auto;display:flex;align-items:center;justify-content:center}
 .w-ring{position:absolute;border-radius:50%;border:1px solid;animation:spin 10s linear infinite}
 .wr1{width:82%;height:82%;border-color:rgba(0,245,255,.28);animation-duration:16s}
-.wr2{width:62%;height:62%;border-color:rgba(255,45,155,.28);animation-duration:11s;animation-direction:reverse}
+.wr2{width:62%;height:62%;border-color:rgba(75,0,130,.5);animation-duration:11s;animation-direction:reverse}
 .wr3{width:42%;height:42%;border-color:rgba(57,255,20,.28);animation-duration:7s}
 .w-dot{position:absolute;width:8px;height:8px;border-radius:50%;top:-4px;left:50%;transform:translateX(-50%)}
 @keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
@@ -147,18 +147,18 @@ section{position:relative;z-index:1}
 .w-arr{position:absolute;top:16px;right:16px;width:34px;height:34px;border:1px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;font-size:14px;transition:all .3s}
 .w-item:hover .w-arr{background:var(--cyan);border-color:var(--cyan);color:#000}
 .view-more-wrap{text-align:center;margin-top:48px}
-#testimonials{padding:120px 48px;background:linear-gradient(180deg,transparent,rgba(155,48,255,.04) 50%,transparent)}
+#testimonials{padding:120px 48px;background:linear-gradient(180deg,transparent,rgba(75,0,130,.06) 50%,transparent)}
 .test-inner{max-width:1300px;margin:0 auto}
 .test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:64px}
 @media(max-width:900px){.test-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.test-grid{grid-template-columns:1fr}}
 .t-card{padding:32px;border:1px solid rgba(255,255,255,.08);background:rgba(6,18,50,.5);backdrop-filter:blur(10px);transition:all .4s}
-.t-card:hover{border-color:rgba(0,245,255,.3);transform:translateY(-6px)}
-.t-stars{color:var(--yellow);font-size:13px;letter-spacing:2px;margin-bottom:14px}
-.t-quote{font-family:var(--font-d);font-size:60px;color:var(--cyan);opacity:.16;line-height:.55;margin-bottom:16px;display:block}
+.t-card:hover{border-color:rgba(75,0,130,.6);transform:translateY(-6px)}
+.t-stars{color:var(--violet);font-size:13px;letter-spacing:2px;margin-bottom:14px}
+.t-quote{font-family:var(--font-d);font-size:60px;color:var(--violet);opacity:.4;line-height:.55;margin-bottom:16px;display:block}
 .t-text{font-family:var(--font-h);font-size:14px;line-height:1.85;color:rgba(255,255,255,.65);margin-bottom:22px;font-style:italic}
 .t-auth{display:flex;align-items:center;gap:12px}
-.t-av{width:42px;height:42px;border-radius:50%;border:2px solid var(--cyan);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-size:12px;font-weight:900;background:linear-gradient(135deg,#0e2147,#0a1628);color:var(--cyan)}
+.t-av{width:42px;height:42px;border-radius:50%;border:2px solid var(--violet);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-size:12px;font-weight:900;background:linear-gradient(135deg,#2D0057,#4B0082);color:#fff}
 .t-name{font-family:var(--font-h);font-size:14px;font-weight:700;color:#fff}
 .t-role{font-family:var(--font-m);font-size:10px;color:rgba(255,255,255,.4);margin-top:2px}
 .test-more-wrap{margin-top:32px;text-align:center}
@@ -170,8 +170,8 @@ section{position:relative;z-index:1}
 @media(max-width:900px){.price-grid{grid-template-columns:1fr;gap:12px}}
 .p-card{padding:48px 34px;border:1px solid rgba(255,255,255,.08);background:rgba(6,18,50,.5);backdrop-filter:blur(10px);position:relative;overflow:hidden;transition:all .4s}
 .p-card.feat{border-color:var(--cyan);background:rgba(0,245,255,.07);transform:scaleY(1.02);z-index:2}
-.p-card:hover:not(.feat){border-color:rgba(255,255,255,.2);transform:translateY(-7px)}
-.p-badge{position:absolute;top:0;left:50%;transform:translateX(-50%);font-family:var(--font-d);font-size:10px;letter-spacing:2px;font-weight:700;background:linear-gradient(135deg,var(--cyan),var(--green));color:#000;padding:5px 18px}
+.p-card:hover:not(.feat){border-color:rgba(75,0,130,.5);transform:translateY(-7px)}
+.p-badge{position:absolute;top:0;left:50%;transform:translateX(-50%);font-family:var(--font-d);font-size:10px;letter-spacing:2px;font-weight:700;background:linear-gradient(135deg,var(--cyan),var(--violet));color:#fff;padding:5px 18px}
 .p-tier{font-family:var(--font-m);font-size:11px;letter-spacing:3px;color:rgba(255,255,255,.4);margin:16px 0 12px}
 .p-price{font-family:var(--font-d);font-size:48px;font-weight:900;color:#fff;line-height:1;margin-bottom:6px}
 .p-price sup{font-size:20px;vertical-align:top;margin-top:8px;display:inline-block;color:var(--cyan)}
@@ -184,18 +184,18 @@ section{position:relative;z-index:1}
 .faq-inner{max-width:760px;margin:0 auto;padding:120px 48px}
 .faq-list{display:flex;flex-direction:column;gap:2px;margin-top:64px}
 .f-item{border:1px solid rgba(255,255,255,.07);background:rgba(6,18,50,.4);backdrop-filter:blur(8px);overflow:hidden;transition:border-color .3s}
-.f-item.open{border-color:rgba(0,245,255,.3)}
+.f-item.open{border-color:rgba(75,0,130,.6)}
 .f-q{padding:22px 26px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;gap:16px;font-family:var(--font-h);font-size:16px;font-weight:600;color:#fff;transition:color .3s}
-.f-item.open .f-q{color:var(--cyan)}
+.f-item.open .f-q{color:var(--violet)}
 .f-icon{width:26px;height:26px;flex-shrink:0;border:1px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1;transition:all .4s}
-.f-item.open .f-icon{transform:rotate(45deg);border-color:var(--cyan);color:var(--cyan);background:rgba(0,245,255,.08)}
+.f-item.open .f-icon{transform:rotate(45deg);border-color:var(--violet);color:var(--violet);background:rgba(75,0,130,.2)}
 .f-a{max-height:0;overflow:hidden;font-family:var(--font-h);font-size:15px;line-height:1.8;color:rgba(255,255,255,.55);transition:max-height .45s,padding .45s}
 .f-item.open .f-a{max-height:300px;padding:0 26px 22px}
 #cta{padding:120px 48px;text-align:center;position:relative;overflow:hidden}
-.cta-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,245,255,.09) 0%,rgba(255,45,155,.04) 50%,transparent 70%)}
+.cta-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,rgba(75,0,130,.15) 0%,rgba(255,45,155,.04) 50%,transparent 70%)}
 .cta-h2{font-family:var(--font-d);font-size:clamp(28px,6vw,70px);font-weight:900;line-height:1.05;margin-bottom:20px;position:relative;z-index:1;color:#fff}
 .cta-h2 .line-a{color:var(--cyan);display:block;text-shadow:0 0 30px rgba(0,245,255,.4)}
-.cta-h2 .line-b{color:var(--pink);display:block;text-shadow:0 0 30px rgba(255,45,155,.4)}
+.cta-h2 .line-b{color:var(--violet);display:block;text-shadow:0 0 30px rgba(75,0,130,.8)}
 .cta-sub{font-family:var(--font-h);font-size:19px;color:rgba(255,255,255,.55);max-width:500px;margin:0 auto 44px;line-height:1.7;position:relative;z-index:1}
 .cta-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
 footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;position:relative;z-index:1}
@@ -230,8 +230,8 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
 <canvas id="bgcanvas"></canvas>
 <nav id="nav">
   <div class="nav-logo">
-    <img src="logo.png" alt="ORKD CORP" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span style="display:none;font-family:'Orbitron',sans-serif;font-size:18px;font-weight:900;letter-spacing:4px;color:var(--cyan)">O.R.K.D.</span>
+    <img src="./logo.png" alt="ORKD CORP" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+    <span style="display:none;font-family:'Orbitron',sans-serif;font-size:18px;font-weight:900;letter-spacing:4px;color:#00f5ff">O.R.K.D.</span>
   </div>
   <ul class="nav-links">
     <li><a href="#services">Services</a></li>
@@ -249,7 +249,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
   <a href="#why" onclick="closeMob()">Why Us</a>
   <a href="#pricing" onclick="closeMob()">Pricing</a>
   <a href="#faq" onclick="closeMob()">FAQ</a>
-  <a href="mailto:info@orkdcorp.com" onclick="closeMob()" style="color:var(--cyan)">Get Started</a>
+  <a href="mailto:info@orkdcorp.com" onclick="closeMob()" style="color:#00f5ff">Get Started</a>
 </div>
 <section id="hero">
   <div class="hero-glow g1"></div>
@@ -257,7 +257,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
   <div class="hero-glow g3"></div>
   <div class="hero-glow g4"></div>
   <div class="hero-logo">
-    <img src="logo.png" alt="ORKD CORP Logo" onerror="this.style.display='none'">
+    <img src="./logo.png" alt="ORKD CORP Logo" onerror="this.style.display='none'">
   </div>
   <div class="hero-badge">* Optimized &bull; Responsive &bull; Kinetic &bull; Design</div>
   <h1 class="hero-h1">
@@ -312,7 +312,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
     <div class="svc-card rv" style="--ac:var(--cyan)"><span class="svc-num">01</span><span class="svc-icon">&#9672;</span><div class="svc-bar"></div><h3 class="svc-title">Brand Identity &amp; Logo Design</h3><p class="svc-desc">From concept to final asset. We build brand systems that own a room. Corporate, startup, or rebrand. We make you unforgettable.</p><div class="svc-tags"><span class="svc-tag">Logo Systems</span><span class="svc-tag">Brand Guidelines</span><span class="svc-tag">Visual Identity</span></div></div>
     <div class="svc-card rv d1" style="--ac:var(--pink)"><span class="svc-num">02</span><span class="svc-icon">&#11041;</span><div class="svc-bar"></div><h3 class="svc-title">Corporate Rebranding</h3><p class="svc-desc">Your brand is your first impression and your last chance. We audit, rebuild, and relaunch with surgical precision and bold vision.</p><div class="svc-tags"><span class="svc-tag">Brand Audit</span><span class="svc-tag">Strategy</span><span class="svc-tag">Full Rollout</span></div></div>
     <div class="svc-card rv d2" style="--ac:var(--green)"><span class="svc-num">03</span><span class="svc-icon">&#11039;</span><div class="svc-bar"></div><h3 class="svc-title">App Development</h3><p class="svc-desc">Instant functionality. Cross-platform. Pixel-perfect. We build apps that people actually use from MVP to full-scale launch.</p><div class="svc-tags"><span class="svc-tag">iOS &amp; Android</span><span class="svc-tag">Web Apps</span><span class="svc-tag">PWA</span></div></div>
-    <div class="svc-card rv d1" style="--ac:var(--yellow)"><span class="svc-num">04</span><span class="svc-icon">&#9673;</span><div class="svc-bar"></div><h3 class="svc-title">Full Stack Web Development</h3><p class="svc-desc">Front-end to back-end. Databases to deployment. We engineer high-performance websites and web applications built to scale and convert.</p><div class="svc-tags"><span class="svc-tag">React</span><span class="svc-tag">Node.js</span><span class="svc-tag">API Integration</span></div></div>
+    <div class="svc-card rv d1" style="--ac:var(--violet)"><span class="svc-num">04</span><span class="svc-icon">&#9673;</span><div class="svc-bar"></div><h3 class="svc-title">Full Stack Web Development</h3><p class="svc-desc">Front-end to back-end. Databases to deployment. We engineer high-performance websites and web applications built to scale and convert.</p><div class="svc-tags"><span class="svc-tag">React</span><span class="svc-tag">Node.js</span><span class="svc-tag">API Integration</span></div></div>
     <div class="svc-card rv d2" style="--ac:var(--purple)"><span class="svc-num">05</span><span class="svc-icon">&#9635;</span><div class="svc-bar"></div><h3 class="svc-title">UI/UX Design</h3><p class="svc-desc">User interfaces that feel inevitable. Intuitive flows, delightful micro-interactions, and experiences that users remember and return to.</p><div class="svc-tags"><span class="svc-tag">Wireframes</span><span class="svc-tag">Prototyping</span><span class="svc-tag">User Testing</span></div></div>
     <div class="svc-card rv d3" style="--ac:var(--orange)"><span class="svc-num">06</span><span class="svc-icon">&#11040;</span><div class="svc-bar"></div><h3 class="svc-title">Motion &amp; Animation</h3><p class="svc-desc">Kinetic design that breathes life into your brand. Logo animations, explainer videos, scroll-triggered effects. Pure visual power.</p><div class="svc-tags"><span class="svc-tag">After Effects</span><span class="svc-tag">3D Motion</span><span class="svc-tag">Web Animation</span></div></div>
     <div class="svc-card rv d1" style="--ac:var(--cyan)"><span class="svc-num">07</span><span class="svc-icon">&#128196;</span><div class="svc-bar"></div><h3 class="svc-title">Grant Writing — Corporate</h3><p class="svc-desc">Compelling research-backed grant proposals that win funding. We write for corporate foundations, government contracts, and private grants.</p><div class="svc-tags"><span class="svc-tag">RFP Response</span><span class="svc-tag">Federal Grants</span><span class="svc-tag">Foundation Grants</span></div></div>
@@ -323,19 +323,19 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
 <section id="why">
   <div class="why-inner">
     <div class="why-vis rv">
-      <div class="w-ring wr1"><div class="w-dot" style="background:var(--cyan)"></div></div>
-      <div class="w-ring wr2"><div class="w-dot" style="background:var(--pink)"></div></div>
-      <div class="w-ring wr3"><div class="w-dot" style="background:var(--green)"></div></div>
+      <div class="w-ring wr1"><div class="w-dot" style="background:#00f5ff"></div></div>
+      <div class="w-ring wr2"><div class="w-dot" style="background:#4B0082"></div></div>
+      <div class="w-ring wr3"><div class="w-dot" style="background:#39ff14"></div></div>
       <div class="why-center">ORKD<large>CORP</large></div>
     </div>
     <div>
       <div class="sec-label rv">Why Choose Us</div>
       <h2 class="sec-h2 rv d1">Built Different.<br>Built to Win.</h2>
       <div class="why-list">
-        <div class="why-feat rv d1" style="--fc:var(--cyan)"><div class="feat-ico">&#9889;</div><div><div class="feat-title">SPEED WITHOUT COMPROMISE</div><div class="feat-desc">72-hour delivery on logos. 2-week turnaround on full brand systems. Fast does not mean sloppy.</div></div></div>
-        <div class="why-feat rv d2" style="--fc:var(--pink)"><div class="feat-ico">&#9672;</div><div><div class="feat-title">CUSTOM. EVERY TIME.</div><div class="feat-desc">Zero templates. Every design built from your brief, your audience, and your ambition.</div></div></div>
-        <div class="why-feat rv d3" style="--fc:var(--green)"><div class="feat-ico">&#9635;</div><div><div class="feat-title">BOLD BY DEFAULT</div><div class="feat-desc">We do not do safe. We do powerful. Every project commands attention in a crowded market.</div></div></div>
-        <div class="why-feat rv d4" style="--fc:var(--yellow)"><div class="feat-ico">&#128196;</div><div><div class="feat-title">GRANT WRITING EXPERTS</div><div class="feat-desc">Proven track record securing funding for corporations and nonprofits. We write grants that get funded.</div></div></div>
+        <div class="why-feat rv d1" style="--fc:#00f5ff"><div class="feat-ico">&#9889;</div><div><div class="feat-title">SPEED WITHOUT COMPROMISE</div><div class="feat-desc">72-hour delivery on logos. 2-week turnaround on full brand systems. Fast does not mean sloppy.</div></div></div>
+        <div class="why-feat rv d2" style="--fc:#ff2d9b"><div class="feat-ico">&#9672;</div><div><div class="feat-title">CUSTOM. EVERY TIME.</div><div class="feat-desc">Zero templates. Every design built from your brief, your audience, and your ambition.</div></div></div>
+        <div class="why-feat rv d3" style="--fc:#39ff14"><div class="feat-ico">&#9635;</div><div><div class="feat-title">BOLD BY DEFAULT</div><div class="feat-desc">We do not do safe. We do powerful. Every project commands attention in a crowded market.</div></div></div>
+        <div class="why-feat rv d4" style="--fc:#4B0082"><div class="feat-ico">&#128196;</div><div><div class="feat-title">GRANT WRITING EXPERTS</div><div class="feat-desc">Proven track record securing funding for corporations and nonprofits. We write grants that get funded.</div></div></div>
       </div>
     </div>
   </div>
@@ -344,10 +344,10 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
   <div class="sec-label rv">How It Works</div>
   <h2 class="sec-h2 rv d1">From Brief to Bold in 4 Steps</h2>
   <div class="proc-list">
-    <div class="proc-step rv" style="--sc:var(--cyan)"><div class="proc-num">01</div><div class="proc-body"><h3 class="proc-title">Discovery &amp; Strategy</h3><p class="proc-desc">We deep-dive into your business, audience, competitors, and goals. No assumptions. Only insights that fuel exceptional creative.</p></div></div>
-    <div class="proc-step rv d1" style="--sc:var(--pink)"><div class="proc-num">02</div><div class="proc-body"><h3 class="proc-title">Concept Development</h3><p class="proc-desc">Our designers craft multiple bold directions. Each concept is purposeful, distinctive, and built to scale across every medium.</p></div></div>
-    <div class="proc-step rv d2" style="--sc:var(--green)"><div class="proc-num">03</div><div class="proc-body"><h3 class="proc-title">Refinement &amp; Delivery</h3><p class="proc-desc">We refine based on your feedback until it is exactly right. Complete asset package delivered print-ready, web-ready, future-ready.</p></div></div>
-    <div class="proc-step rv d3" style="--sc:var(--yellow)"><div class="proc-num">04</div><div class="proc-body"><h3 class="proc-title">Launch &amp; Support</h3><p class="proc-desc">Full launch support, implementation guidance, and 30-day post-delivery access to the team. We do not disappear.</p></div></div>
+    <div class="proc-step rv" style="--sc:#00f5ff"><div class="proc-num">01</div><div class="proc-body"><h3 class="proc-title">Discovery &amp; Strategy</h3><p class="proc-desc">We deep-dive into your business, audience, competitors, and goals. No assumptions. Only insights that fuel exceptional creative.</p></div></div>
+    <div class="proc-step rv d1" style="--sc:#ff2d9b"><div class="proc-num">02</div><div class="proc-body"><h3 class="proc-title">Concept Development</h3><p class="proc-desc">Our designers craft multiple bold directions. Each concept is purposeful, distinctive, and built to scale across every medium.</p></div></div>
+    <div class="proc-step rv d2" style="--sc:#39ff14"><div class="proc-num">03</div><div class="proc-body"><h3 class="proc-title">Refinement &amp; Delivery</h3><p class="proc-desc">We refine based on your feedback until it is exactly right. Complete asset package delivered print-ready, web-ready, future-ready.</p></div></div>
+    <div class="proc-step rv d3" style="--sc:#4B0082"><div class="proc-num">04</div><div class="proc-body"><h3 class="proc-title">Launch &amp; Support</h3><p class="proc-desc">Full launch support, implementation guidance, and 30-day post-delivery access to the team. We do not disappear.</p></div></div>
   </div>
 </div>
 <section id="work">
@@ -445,8 +445,8 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
 <footer>
   <div class="ft-grid">
     <div>
-      <img src="logo.png" alt="ORKD CORP" class="ft-logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-      <span style="display:none;font-family:'Orbitron',sans-serif;font-size:22px;font-weight:900;letter-spacing:4px;color:var(--cyan);margin-bottom:14px;display:block">O.R.K.D.</span>
+      <img src="./logo.png" alt="ORKD CORP" class="ft-logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <span style="display:none;font-family:'Orbitron',sans-serif;font-size:22px;font-weight:900;letter-spacing:4px;color:#00f5ff;margin-bottom:14px;display:block">O.R.K.D.</span>
       <p class="ft-about">Optimized. Responsive. Kinetic. Design. We build brands that command attention, drive conversion, and stand the test of time.</p>
       <div class="ft-socials">
         <a href="https://www.tiktok.com/@orkdshop" target="_blank" class="ft-soc">TT</a>
@@ -489,7 +489,10 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
   </div>
   <div class="ft-bottom">
     <p class="ft-copy">&copy; 2026 ORKD CORP. All rights reserved. | <a href="https://www.orkdcorp.com">www.orkdcorp.com</a> | (980) 422-1679</p>
-    <div class="ft-legal"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+    <div class="ft-legal">
+      <a href="policy.html">Privacy Policy</a>
+      <a href="policy.html">Terms of Service</a>
+    </div>
   </div>
 </footer>
 <script>
@@ -501,7 +504,7 @@ document.querySelectorAll('a,button,.svc-card,.f-q').forEach(function(el){el.add
 var canvas=document.getElementById('bgcanvas'),ctx=canvas.getContext('2d'),W=0,H=0;
 function setSize(){W=canvas.width=window.innerWidth;H=canvas.height=window.innerHeight;}
 setSize();window.addEventListener('resize',setSize);
-var COLORS=['#00f5ff','#ff2d9b','#39ff14','#ffd600','#9b30ff','#ff6b1a'];
+var COLORS=['#00f5ff','#ff2d9b','#39ff14','#4B0082','#9b30ff','#ff6b1a'];
 var pts=[];
 function mkPt(){return{x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4,r:Math.random()*1.5+.4,c:COLORS[Math.floor(Math.random()*6)],a:Math.random()*.35+.08};}
 for(var i=0;i<150;i++)pts.push(mkPt());
@@ -518,7 +521,4 @@ document.querySelectorAll('.rv').forEach(function(el){obs.observe(el);});
 document.querySelectorAll('.f-q').forEach(function(q){q.addEventListener('click',function(){var item=q.parentElement,was=item.classList.contains('open');document.querySelectorAll('.f-item').forEach(function(i){i.classList.remove('open');});if(!was)item.classList.add('open');});});
 function filterWork(cat,btn){document.querySelectorAll('.pf-btn').forEach(function(b){b.classList.remove('active');});btn.classList.add('active');document.querySelectorAll('.w-item').forEach(function(item){if(cat==='all'||item.dataset.cat===cat){item.style.display='block';}else{item.style.display='none';}});}
 function toggleTestimonials(btn){var el=document.getElementById('testMore');el.classList.toggle('open');btn.innerHTML=el.classList.contains('open')?'Show Less &#9650;':'Show More Client Reviews (44 more) &#9660;';}
-document.addEventListener('mousemove',function(e){var xr=(e.clientX/window.innerWidth-.5)*20,yr=(e.clientY/window.innerHeight-.5)*20;document.querySelectorAll('.hero-glow').forEach(function(g,i){var f=(i+1)*.4;g.style.transform='translate('+xr*f+'px,'+yr*f+'px)';});});
-</script>
-</body>
-</html>
+document.addEventListener('mousemove',function(e){var xr=(e.clientX/window.innerWidth-.5)*20,yr=(e.client
