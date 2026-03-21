@@ -521,4 +521,9 @@ document.querySelectorAll('.rv').forEach(function(el){obs.observe(el);});
 document.querySelectorAll('.f-q').forEach(function(q){q.addEventListener('click',function(){var item=q.parentElement,was=item.classList.contains('open');document.querySelectorAll('.f-item').forEach(function(i){i.classList.remove('open');});if(!was)item.classList.add('open');});});
 function filterWork(cat,btn){document.querySelectorAll('.pf-btn').forEach(function(b){b.classList.remove('active');});btn.classList.add('active');document.querySelectorAll('.w-item').forEach(function(item){if(cat==='all'||item.dataset.cat===cat){item.style.display='block';}else{item.style.display='none';}});}
 function toggleTestimonials(btn){var el=document.getElementById('testMore');el.classList.toggle('open');btn.innerHTML=el.classList.contains('open')?'Show Less &#9650;':'Show More Client Reviews (44 more) &#9660;';}
-document.addEventListener('mousemove',function(e){var xr=(e.clientX/window.innerWidth-.5)*20,yr=(e.client
+document.addEventListener('mousemove',function(e){var xr=(e.clientX/window.innerWidth-.5)*20,yr=(e.clientY/window.innerHeight-.5)*20;
+  document.querySelectorAll('.hero-glow').forEach(function(g,i){var f=(i+1)*.4;g.style.transform='translate('+xr*f+'px,'+yr*f+'px)';});
+});
+</script>
+</body>
+</html>
