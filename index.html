@@ -222,6 +222,26 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
 .rv.on{opacity:1;transform:translateY(0)}
 .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
 @media(max-width:768px){.sec-wrap{padding:80px 22px}#why,#testimonials,#cta,#work{padding:80px 22px}.faq-inner{padding:80px 22px}footer{padding:52px 22px 28px}.hero-stats{gap:24px}.proc-step{grid-template-columns:56px 1fr;gap:16px}.proc-num{width:56px;height:56px;font-size:15px}.proc-step::after{left:27px;top:56px}.hero-logo img{height:130px}}
+
+/* ---- contact ---- */
+.ct-inner{max-width:1380px;margin:0 auto;display:grid;grid-template-columns:1fr 1.2fr;gap:64px;align-items:start}
+.ct-direct{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px}
+.ct-direct li{display:flex;flex-direction:column;gap:2px}
+.ct-direct span{font-family:var(--font-m);font-size:11px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.ct-direct a{font-family:var(--font-h);font-size:20px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(0,245,255,.4);align-self:flex-start}
+.ct-direct a:hover{color:var(--cyan)}
+.ct-form{padding:36px;border:1px solid rgba(255,255,255,.08);background:rgba(6,18,50,.55);backdrop-filter:blur(10px);display:flex;flex-direction:column;gap:18px}
+.ct-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ct-field{display:flex;flex-direction:column;gap:8px}
+.ct-field span{font-family:var(--font-m);font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.65)}
+.ct-field input,.ct-field select,.ct-field textarea{font:16px var(--font-h);color:#fff;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18);padding:13px 14px;border-radius:2px;width:100%}
+.ct-field select option{color:#000}
+.ct-field input:focus,.ct-field select:focus,.ct-field textarea:focus{outline:2px solid var(--cyan);outline-offset:1px;border-color:var(--cyan)}
+.ct-field .bad{border-color:#ff5c7a}
+.ct-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.ct-status{font-family:var(--font-h);font-size:15px;min-height:1.2em;margin:0;color:rgba(255,255,255,.8)}
+.ct-status.ok{color:#39ff14}.ct-status.err{color:#ff7a93}
+@media(max-width:900px){.ct-inner{grid-template-columns:1fr;gap:36px}.ct-row{grid-template-columns:1fr}.ct-form{padding:24px}}
 </style>
 </head>
 <body>
@@ -240,7 +260,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
     <li><a href="#pricing">Pricing</a></li>
     <li><a href="#faq">FAQ</a></li>
   </ul>
-  <a href="mailto:info@orkdcorp.com" class="nav-btn">Get Started</a>
+  <a href="#contact" class="nav-btn">Get Started</a>
   <button class="hbg" id="hbg"><span></span><span></span><span></span></button>
 </nav>
 <div class="mob-menu" id="mob">
@@ -249,7 +269,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
   <a href="#why" onclick="closeMob()">Why Us</a>
   <a href="#pricing" onclick="closeMob()">Pricing</a>
   <a href="#faq" onclick="closeMob()">FAQ</a>
-  <a href="mailto:info@orkdcorp.com" onclick="closeMob()" style="color:#00f5ff">Get Started</a>
+  <a href="#contact" onclick="closeMob()" style="color:#00f5ff">Get Started</a>
 </div>
 <section id="hero">
   <div class="hero-glow g1"></div>
@@ -267,7 +287,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
   </h1>
   <p class="hero-p">ORKD CORP transforms businesses through <strong>bold branding</strong>, precision UX/UI design in Figma, and full-stack website development that drives results.</p>
   <div class="hero-btns">
-    <a href="mailto:info@orkdcorp.com" class="btn-glow"><span>Start Your Project</span></a>
+    <a href="#contact" class="btn-glow"><span>Start Your Project</span></a>
     <a href="#work" class="btn-outline">View Our Work &rarr;</a>
   </div>
   <div class="hero-stats">
@@ -279,6 +299,21 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
   <div class="scroll-hint" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
     <span>SCROLL</span><div class="scroll-line"></div>
   </div>
+<!-- ============ SERVICES ============ -->
+<div class="sec-wrap" id="services">
+  <div class="sec-label rv">Services</div>
+  <h2 class="sec-h2 rv d1">Websites Designed in Figma, Built to Perform</h2>
+  <p class="sec-p rv d2">Every project starts with your users and ends with a fast, accessible website that turns visitors into customers.</p>
+  <div class="svc-grid">
+    <div class="svc-card rv" style="--ac:#00f5ff"><span class="svc-num">01</span><span class="svc-icon" aria-hidden="true">&#128187;</span><div class="svc-bar"></div><h3 class="svc-title">Website Development</h3><p class="svc-desc">Custom, mobile-first websites coded by hand &mdash; fast-loading, secure, SEO-ready and easy for you to update.</p><div class="svc-tags"><span class="svc-tag">HTML/CSS/JS</span><span class="svc-tag">React</span><span class="svc-tag">Responsive</span></div></div>
+    <div class="svc-card rv d1" style="--ac:#ff2d9b"><span class="svc-num">02</span><span class="svc-icon" aria-hidden="true">&#128269;</span><div class="svc-bar"></div><h3 class="svc-title">UX Research &amp; Strategy</h3><p class="svc-desc">User interviews, competitor review, personas and journey maps so every page is built around what your customers need.</p><div class="svc-tags"><span class="svc-tag">Personas</span><span class="svc-tag">Journey Maps</span><span class="svc-tag">Site Maps</span></div></div>
+    <div class="svc-card rv d2" style="--ac:#a259ff"><span class="svc-num">03</span><span class="svc-icon" aria-hidden="true">&#127912;</span><div class="svc-bar"></div><h3 class="svc-title">UI Design in Figma</h3><p class="svc-desc">Wireframes to polished, high-fidelity screens in Figma, with a reusable design system for colors, type and components.</p><div class="svc-tags"><span class="svc-tag">Figma</span><span class="svc-tag">Wireframes</span><span class="svc-tag">Design Systems</span></div></div>
+    <div class="svc-card rv" style="--ac:#39ff14"><span class="svc-num">04</span><span class="svc-icon" aria-hidden="true">&#128241;</span><div class="svc-bar"></div><h3 class="svc-title">Prototyping &amp; Usability Testing</h3><p class="svc-desc">Clickable Figma prototypes tested with real users before a line of code is written &mdash; fewer surprises, better results.</p><div class="svc-tags"><span class="svc-tag">Prototypes</span><span class="svc-tag">User Testing</span><span class="svc-tag">Iteration</span></div></div>
+    <div class="svc-card rv d1" style="--ac:#ffd700"><span class="svc-num">05</span><span class="svc-icon" aria-hidden="true">&#9855;</span><div class="svc-bar"></div><h3 class="svc-title">Accessibility &amp; Redesigns</h3><p class="svc-desc">WCAG 2.1 AA audits and fixes, plus redesigns of outdated sites so they work for every visitor on every device.</p><div class="svc-tags"><span class="svc-tag">WCAG 2.1 AA</span><span class="svc-tag">Audits</span><span class="svc-tag">Redesigns</span></div></div>
+    <div class="svc-card rv d2" style="--ac:#00f5ff"><span class="svc-num">06</span><span class="svc-icon" aria-hidden="true">&#128736;&#65039;</span><div class="svc-bar"></div><h3 class="svc-title">Website Care Plans</h3><p class="svc-desc">Monthly updates, backups, speed checks and content changes so your site stays secure and current after launch.</p><div class="svc-tags"><span class="svc-tag">Maintenance</span><span class="svc-tag">Hosting Help</span><span class="svc-tag">Monthly</span></div></div>
+  </div>
+</div>
+
 <section id="work">
   <div class="work-hd">
     <div class="sec-label rv">Portfolio</div>
@@ -392,7 +427,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
        3. Commit changes - live in 60 seconds! -->
 
   <div class="view-more-wrap rv">
-    <a href="mailto:info@orkdcorp.com" class="btn-outline">See All Projects &rarr;</a>
+    <a href="#contact" class="btn-outline">Start Your Project &rarr;</a>
   </div>
 </section>
 <div class="sec-wrap" id="process">
@@ -428,9 +463,31 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
     <div class="w-item rv d2" data-cat="app"><img src="portfolio/ux-team-workshop.jpg" alt="Team reviewing Figma screens and wireframes together" loading="lazy" width="1200" height="904"><div class="w-ov"><span class="w-cat">Our Process</span><div class="w-title">Prototype &amp; Hand-off</div><div class="w-desc">Clickable Figma prototypes, then a pixel-perfect build</div></div><div class="w-arr">&rarr;</div></div>
   </div>
   <div class="view-more-wrap rv">
-    <a href="mailto:info@orkdcorp.com" class="btn-outline">See All Projects &rarr;</a>
+    <a href="#contact" class="btn-outline">Start Your Project &rarr;</a>
   </div>
 </section>
+<!-- ============ WHY US ============ -->
+<div class="sec-wrap" id="why">
+  <div class="why-inner">
+    <div class="why-vis rv" aria-hidden="true">
+      <div class="w-ring" style="inset:0;border-color:rgba(0,245,255,.35)"><span class="w-dot" style="background:#00f5ff"></span></div>
+      <div class="w-ring" style="inset:14%;border-color:rgba(255,45,155,.35);animation-duration:14s;animation-direction:reverse"><span class="w-dot" style="background:#ff2d9b"></span></div>
+      <div class="w-ring" style="inset:28%;border-color:rgba(162,89,255,.4);animation-duration:8s"><span class="w-dot" style="background:#a259ff"></span></div>
+      <div class="why-center">UX<br>+UI</div>
+    </div>
+    <div>
+      <div class="sec-label rv">Why ORKD</div>
+      <h2 class="sec-h2 rv d1">Design-Led. Developer-Built.</h2>
+      <div class="why-list">
+        <div class="why-feat rv d1" style="--fc:#00f5ff"><span class="svc-icon" style="font-size:28px;margin:0" aria-hidden="true">&#127919;</span><div><h3 class="svc-title" style="font-size:18px">You see it before we build it</h3><p class="svc-desc" style="margin:0">Review every screen in Figma and click through a working prototype before development starts.</p></div></div>
+        <div class="why-feat rv d2" style="--fc:#ff2d9b"><span class="svc-icon" style="font-size:28px;margin:0" aria-hidden="true">&#128101;</span><div><h3 class="svc-title" style="font-size:18px">One team, design to launch</h3><p class="svc-desc" style="margin:0">The people who design your site also build it &mdash; nothing gets lost in hand-off.</p></div></div>
+        <div class="why-feat rv d3" style="--fc:#a259ff"><span class="svc-icon" style="font-size:28px;margin:0" aria-hidden="true">&#128241;</span><div><h3 class="svc-title" style="font-size:18px">Mobile-first and accessible</h3><p class="svc-desc" style="margin:0">Designed for phones first and checked against WCAG 2.1 AA so everyone can use your site.</p></div></div>
+        <div class="why-feat rv d3" style="--fc:#39ff14"><span class="svc-icon" style="font-size:28px;margin:0" aria-hidden="true">&#128176;</span><div><h3 class="svc-title" style="font-size:18px">Clear, flat pricing</h3><p class="svc-desc" style="margin:0">A fixed quote up front and a written scope &mdash; no surprise invoices.</p></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <section id="testimonials">
   <div class="test-inner">
     <div class="sec-label rv">200+ Happy Clients</div>
@@ -464,9 +521,9 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
   <h2 class="sec-h2 rv d1">Transparent Pricing.<br>Exclusive Results.</h2>
   <p class="sec-p rv d2">Every tier includes direct access to our senior team. No juniors. No outsourcing.</p>
   <div class="price-grid">
-    <div class="p-card rv"><div class="p-tier">Starter</div><div class="p-price"><sup>$</sup>997</div><div class="p-period">one-time project</div><ul class="p-features"><li>Logo design (3 concepts)</li><li>Brand color palette</li><li>Typography selection</li><li>All source files</li><li>2 revision rounds</li><li class="no">Brand guidelines</li><li class="no">App development</li></ul><a href="mailto:info@orkdcorp.com" class="btn-outline" style="display:block;text-align:center">Start Project &rarr;</a></div>
-    <div class="p-card feat rv d1"><div class="p-badge">MOST POPULAR</div><div class="p-tier">Pro Brand</div><div class="p-price"><sup>$</sup>3,997</div><div class="p-period">complete brand system</div><ul class="p-features"><li>Full logo system (5 concepts)</li><li>Complete brand guidelines</li><li>Web design (5 pages)</li><li>Social media kit</li><li>Stationery design</li><li>Unlimited revisions</li><li>30-day support</li><li class="no">App development</li></ul><a href="mailto:info@orkdcorp.com" class="btn-glow" style="display:block;text-align:center"><span>Get Started Now &rarr;</span></a></div>
-    <div class="p-card rv d2"><div class="p-tier">Enterprise</div><div class="p-price"><sup>$</sup>9,997</div><div class="p-period">full digital presence</div><ul class="p-features"><li>Everything in Pro Brand</li><li>Full stack web development</li><li>Mobile app (iOS + Android)</li><li>Motion &amp; animation</li><li>Unlimited revisions</li><li>90-day dedicated support</li><li>Quarterly brand review</li></ul><a href="mailto:info@orkdcorp.com" class="btn-outline" style="display:block;text-align:center">Contact Us &rarr;</a></div>
+    <div class="p-card rv"><div class="p-tier">Starter</div><div class="p-price"><sup>$</sup>997</div><div class="p-period">one-time project</div><ul class="p-features"><li>Logo design (3 concepts)</li><li>Brand color palette</li><li>Typography selection</li><li>All source files</li><li>2 revision rounds</li><li class="no">Brand guidelines</li><li class="no">App development</li></ul><a href="#contact" class="btn-outline" style="display:block;text-align:center">Start Project &rarr;</a></div>
+    <div class="p-card feat rv d1"><div class="p-badge">MOST POPULAR</div><div class="p-tier">Pro Brand</div><div class="p-price"><sup>$</sup>3,997</div><div class="p-period">complete brand system</div><ul class="p-features"><li>Full logo system (5 concepts)</li><li>Complete brand guidelines</li><li>Web design (5 pages)</li><li>Social media kit</li><li>Stationery design</li><li>Unlimited revisions</li><li>30-day support</li><li class="no">App development</li></ul><a href="#contact" class="btn-glow" style="display:block;text-align:center"><span>Get Started Now &rarr;</span></a></div>
+    <div class="p-card rv d2"><div class="p-tier">Enterprise</div><div class="p-price"><sup>$</sup>9,997</div><div class="p-period">full digital presence</div><ul class="p-features"><li>Everything in Pro Brand</li><li>Full stack web development</li><li>Mobile app (iOS + Android)</li><li>Motion &amp; animation</li><li>Unlimited revisions</li><li>90-day dedicated support</li><li>Quarterly brand review</li></ul><a href="#contact" class="btn-outline" style="display:block;text-align:center">Contact Us &rarr;</a></div>
   </div>
 </div>
 <div class="faq-inner" id="faq">
@@ -487,10 +544,50 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
   <h2 class="cta-h2 rv d1"><span class="line-a">Ready to Build</span><span class="line-b">Something Powerful?</span></h2>
   <p class="cta-sub rv d2">Join 200+ businesses that chose to dominate their market with ORKD. Your transformation starts with one conversation.</p>
   <div class="cta-btns rv d3">
-    <a href="mailto:info@orkdcorp.com" class="btn-glow"><span>Email Us Now</span></a>
+    <a href="#contact" class="btn-glow"><span>Start Your Project</span></a>
     <a href="tel:+19804221679" class="btn-outline">Call (980) 422-1679 &rarr;</a>
   </div>
 </section>
+<!-- ============ CONTACT ============ -->
+<div class="sec-wrap" id="contact">
+  <div class="ct-inner">
+    <div>
+      <div class="sec-label rv">Contact</div>
+      <h2 class="sec-h2 rv d1">Start Your Project</h2>
+      <p class="sec-p rv d2" style="margin-bottom:28px">Tell us about your website. We reply within one business day with next steps and a flat-rate quote.</p>
+      <ul class="ct-direct rv d3">
+        <li><span>Email</span><a href="mailto:info@orkdcorp.com">info@orkdcorp.com</a></li>
+        <li><span>Phone</span><a href="tel:+19804221679">(980) 422-1679</a></li>
+      </ul>
+    </div>
+    <form class="ct-form rv d1" id="contactForm" action="https://formsubmit.co/info@orkdcorp.com" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="New project inquiry from orkdcorp.com">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="text" name="_honey" class="ct-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="ct-row">
+        <label class="ct-field"><span>Full name *</span><input type="text" name="name" autocomplete="name" required></label>
+        <label class="ct-field"><span>Email *</span><input type="email" name="email" autocomplete="email" required></label>
+      </div>
+      <div class="ct-row">
+        <label class="ct-field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel"></label>
+        <label class="ct-field"><span>Service</span><select name="service">
+          <option>New website (design + development)</option>
+          <option>UX/UI design in Figma</option>
+          <option>Website redesign</option>
+          <option>Accessibility audit</option>
+          <option>Website care plan</option>
+          <option>Branding</option>
+          <option>Something else</option>
+        </select></label>
+      </div>
+      <label class="ct-field"><span>Tell us about your project *</span><textarea name="message" rows="5" required></textarea></label>
+      <button type="submit" class="btn-glow" style="border:0;cursor:pointer;width:100%"><span>Send My Project Details</span></button>
+      <p class="ct-status" id="ctStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+
 <footer>
   <div class="ft-grid">
     <div>
@@ -573,6 +670,27 @@ function toggleTestimonials(btn){var el=document.getElementById('testMore');el.c
 document.addEventListener('mousemove',function(e){var xr=(e.clientX/window.innerWidth-.5)*20,yr=(e.clientY/window.innerHeight-.5)*20;
   document.querySelectorAll('.hero-glow').forEach(function(g,i){var f=(i+1)*.4;g.style.transform='translate('+xr*f+'px,'+yr*f+'px)';});
 });
+</script>
+
+<script>
+/* Contact form: sends to info@orkdcorp.com via FormSubmit, without leaving the page */
+(function(){
+  var f=document.getElementById('contactForm'); if(!f) return;
+  var st=document.getElementById('ctStatus'), btn=f.querySelector('button[type=submit]');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=[];
+    [f.name,f.email,f.message].forEach(function(el){el.classList.remove('bad'); if(!el.value.trim()) bad.push(el);});
+    if(f.email.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value)) bad.push(f.email);
+    if(bad.length){bad.forEach(function(el){el.classList.add('bad');}); st.className='ct-status err'; st.textContent='Please fill in your name, a valid email and a few words about your project.'; bad[0].focus(); return;}
+    btn.disabled=true; var lbl=btn.innerHTML; btn.innerHTML='<span>Sending\u2026</span>'; st.className='ct-status'; st.textContent='';
+    fetch('https://formsubmit.co/ajax/info@orkdcorp.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
+      .then(function(r){return r.json().then(function(d){if(!r.ok||d.success==='false'||d.success===false) throw new Error(d.message||'failed'); return d;});})
+      .then(function(){f.reset(); st.className='ct-status ok'; st.textContent='Thank you! Your project details were sent to info@orkdcorp.com. We\u2019ll reply within one business day.';})
+      .catch(function(){st.className='ct-status err'; st.innerHTML='Sorry, that didn\u2019t send. Please email <a href="mailto:info@orkdcorp.com" style="color:inherit">info@orkdcorp.com</a> or call <a href="tel:+19804221679" style="color:inherit">(980) 422-1679</a>.';})
+      .then(function(){btn.disabled=false; btn.innerHTML=lbl;});
+  });
+})();
 </script>
 </body>
 </html>
