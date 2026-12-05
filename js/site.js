@@ -64,3 +64,20 @@ document.addEventListener('mousemove',function(e){var xr=(e.clientX/window.inner
   lb.addEventListener('click',function(e){if(e.target!==im) close();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('on')) close();});
 })();
+
+/* Holiday Business Blowout: countdown + automatic end */
+(function(){
+  var END=new Date('2027-01-16T06:59:59Z').getTime();
+  function over(){document.documentElement.classList.add('sale-over');}
+  if(Date.now()>END){over();return;}
+  var f=document.getElementById('contactForm');
+  if(f && !f.querySelector('[name=promo]')){var h=document.createElement('input');h.type='hidden';h.name='promo';h.value='Holiday Business Blowout (sale pricing + 3 months free care + 25% deposit)';f.appendChild(h);}
+  var boxes=document.querySelectorAll('[data-count]'); if(!boxes.length) return;
+  function pad(n){return n<10?'0'+n:''+n;}
+  function tick(){
+    var ms=END-Date.now(); if(ms<=0){over();return;}
+    var d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,s=Math.floor(ms/1e3)%60;
+    boxes.forEach(function(b){var k=b.getAttribute('data-count');b.textContent=k==='d'?d:k==='h'?pad(h):k==='m'?pad(m):pad(s);});
+  }
+  tick(); setInterval(tick,1000);
+})();

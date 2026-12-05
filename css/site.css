@@ -319,3 +319,42 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 48px 32px;positio
 @media(max-width:1000px){.cs-meta{grid-template-columns:repeat(2,1fr)}.addon-grid{grid-template-columns:repeat(2,1fr)}.cs-gallery.phones{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:900px){.proj-grid,.cs-cols,.svc-detail,.about-grid{grid-template-columns:1fr}.svc-detail:nth-child(even) .svc-detail-img{order:0}.cs-gallery,.photo-strip{grid-template-columns:1fr 1fr}.page-hero{padding:130px 22px 50px}.cs-hero-shot{padding:0 22px}}
 @media(max-width:560px){.cs-gallery,.photo-strip,.addon-grid{grid-template-columns:1fr}.cs-gallery.phones{grid-template-columns:1fr 1fr}.cs-meta{grid-template-columns:1fr}.timeline div{grid-template-columns:1fr;gap:4px}}
+
+/* =========== Holiday Business Blowout =========== */
+.promo{position:relative;z-index:2;max-width:1380px;margin:40px auto 0;padding:0 48px}
+.promo-inner{position:relative;overflow:hidden;padding:52px 48px;text-align:left;border:1px solid rgba(255,215,0,.45);background:linear-gradient(135deg,rgba(120,8,28,.55),rgba(6,18,50,.85) 45%,rgba(6,70,40,.55));box-shadow:0 0 60px rgba(255,45,85,.18),inset 0 0 80px rgba(255,215,0,.05)}
+.promo-inner::before{content:'';position:absolute;inset:-50%;background-image:radial-gradient(circle,rgba(255,255,255,.8) 1px,transparent 1.6px),radial-gradient(circle,rgba(255,255,255,.5) 1px,transparent 1.4px);background-size:90px 90px,140px 140px;background-position:0 0,45px 70px;animation:snow 22s linear infinite;opacity:.35;pointer-events:none}
+@keyframes snow{to{transform:translateY(140px)}}
+.promo-inner>*{position:relative}
+.promo-tag{display:inline-flex;gap:10px;align-items:center;font-family:var(--font-m);font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#ffd700;border:1px solid rgba(255,215,0,.5);padding:8px 14px;margin-bottom:22px}
+.promo-h{font-family:var(--font-d);font-weight:900;font-size:clamp(30px,5.2vw,62px);line-height:1.05;color:#fff;margin:0 0 16px}
+.promo-h span{background:linear-gradient(90deg,#ff3b5c,#ffd700,#39ff14);-webkit-background-clip:text;background-clip:text;color:transparent}
+.promo-p{font-family:var(--font-h);font-size:18px;line-height:1.7;color:rgba(255,255,255,.78);max-width:760px;margin:0 0 28px}
+.promo-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.promo-deals{list-style:none;padding:0;margin:0 0 28px;display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.promo-deals li{padding:18px 18px;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.08)}
+.promo-deals b{display:block;font-family:var(--font-m);font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:6px}
+.promo-deals s{font-family:var(--font-h);font-size:15px;color:rgba(255,255,255,.45)}
+.promo-deals strong{display:block;font-family:var(--font-d);font-size:26px;color:#ffd700}
+.promo-perks{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+.promo-perks li{display:flex;gap:12px;align-items:flex-start;font-family:var(--font-h);font-size:17px;color:#fff;line-height:1.5}
+.promo-perks li::before{content:'\2713';flex:0 0 26px;height:26px;display:grid;place-items:center;border-radius:50%;background:#39ff14;color:#000;font-weight:900;font-size:14px}
+.promo-count{display:flex;gap:10px;margin:0 0 26px}
+.promo-count div{min-width:74px;padding:12px 8px;text-align:center;background:rgba(0,0,0,.45);border:1px solid rgba(255,215,0,.35)}
+.promo-count span{display:block;font-family:var(--font-d);font-size:30px;font-weight:900;color:#fff;line-height:1}
+.promo-count small{font-family:var(--font-m);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.promo-btns{display:flex;gap:14px;flex-wrap:wrap}
+.promo-fine{font-family:var(--font-h);font-size:13px;color:rgba(255,255,255,.5);margin:18px 0 0}
+/* sale prices on package cards */
+.p-card{position:relative}
+.p-sale-tag{position:absolute;top:16px;right:16px;font-family:var(--font-m);font-size:11px;letter-spacing:2px;color:#000;background:#ffd700;padding:5px 9px;font-weight:700}
+.p-was{font-family:var(--font-h);font-size:15px;color:rgba(255,255,255,.5);margin-bottom:2px}
+.p-was s{margin-right:8px}.p-was span{color:#39ff14;font-weight:700}
+.p-price .reg-amt{display:none}
+.p-bonus{font-family:var(--font-h);font-size:14px;color:#ffd700;margin:-6px 0 18px}
+html.sale-over .promo,html.sale-over .p-sale-tag,html.sale-over .p-was,html.sale-over .p-bonus,html.sale-over .p-price .sale-amt,html.sale-over .ct-promo{display:none!important}
+html.sale-over .p-price .reg-amt{display:inline}
+.ct-promo{padding:14px 16px;border:1px solid rgba(255,215,0,.45);background:rgba(120,8,28,.35);font-family:var(--font-h);font-size:15px;color:#fff}
+.ct-promo b{color:#ffd700}
+@media(max-width:900px){.promo{padding:0 22px}.promo-inner{padding:36px 24px}.promo-grid{grid-template-columns:1fr;gap:26px}.promo-deals{grid-template-columns:1fr}.promo-count div{min-width:0;flex:1}}
+@media(prefers-reduced-motion:reduce){.promo-inner::before{animation:none}}
