@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | ORKD CORP — Website Development & UX/UI Design</title>
+<meta name="description" content="Website development, UX research, UI design in Figma, prototyping and usability testing, accessibility audits and website care plans from ORKD CORP.">
+<link rel="canonical" href="https://www.orkdcorp.com/services.html">
+<meta property="og:title" content="Services | ORKD CORP — Website Development & UX/UI Design">
+<meta property="og:description" content="Website development, UX research, UI design in Figma, prototyping and usability testing, accessibility audits and website care plans from ORKD CORP.">
+<meta property="og:image" content="https://www.orkdcorp.com/portfolio/ux-team-workshop.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=3">
+</head>
+<body>
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+<canvas id="bgcanvas"></canvas>
+<nav id="nav">
+  <div class="nav-logo">
+    <a href="index.html" aria-label="ORKD CORP home"><img src="logo.png" alt="ORKD CORP" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+    <span style="display:none;font-family:'Orbitron',sans-serif;font-size:18px;font-weight:900;letter-spacing:4px;color:#00f5ff">O.R.K.D.</span></a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html" class="active" aria-current="page">Services</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+  <a href="contact.html" class="nav-btn">Get Started</a>
+  <button class="hbg" id="hbg" aria-label="Open menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mob-menu" id="mob">
+  <a href="index.html" onclick="closeMob()">Home</a>
+  <a href="services.html" onclick="closeMob()" class="active" aria-current="page">Services</a>
+  <a href="portfolio.html" onclick="closeMob()">Portfolio</a>
+  <a href="pricing.html" onclick="closeMob()">Pricing</a>
+  <a href="about.html" onclick="closeMob()">About</a>
+  <a href="contact.html" onclick="closeMob()">Contact</a>
+  <a href="contact.html" onclick="closeMob()" style="color:#00f5ff">Get Started</a>
+</div>
+<header class="page-hero">
+  <div role="navigation" class="crumbs rv" aria-label="Breadcrumb"><a href="index.html">Home</a> / Services</div><div class="sec-label rv">Services</div>
+  <h1 class="sec-h2 rv d1">Everything Your Website Needs</h1>
+  <p class="sec-p rv d2">Research, Figma design, development and long-term care &mdash; one team from first conversation to launch and beyond.</p>
+</header>
+<div class="sec-wrap sec-tight">
+  <section class="svc-detail" id="web">
+    <div class="svc-detail-img rv"><img src="portfolio/ui-design-figma.jpg" alt="Website Development at ORKD" loading="lazy"></div>
+    <div class="rv d1"><h2 class="sec-label" style="margin-bottom:10px">Website Development</h2><h3>Website Development</h3><p>Custom websites coded by hand from your approved Figma designs &mdash; fast-loading, secure, search-ready and easy to update. Built mobile-first so they look and work great on every phone, tablet and desktop.</p><ul class="cs-list"><li>Responsive HTML/CSS/JavaScript or React</li><li>Booking, payment and form integrations</li><li>On-page SEO, analytics and speed tuning</li><li>Hosting, domain and launch setup</li></ul><p class="from" style="margin-top:18px">Included in every package</p></div>
+  </section>
+  <section class="svc-detail" id="ux">
+    <div class="svc-detail-img rv"><img src="portfolio/ux-user-research.jpg" alt="UX Research and Strategy at ORKD" loading="lazy"></div>
+    <div class="rv d1"><h2 class="sec-label" style="margin-bottom:10px">UX Research &amp; Strategy</h2><h3>UX Research &amp; Strategy</h3><p>Before we design anything, we learn who your customers are and what they need. Research shapes every decision, so your site is built around real behavior instead of guesses.</p><ul class="cs-list"><li>Stakeholder and customer interviews</li><li>Competitor and content audits</li><li>Personas, journey maps and site maps</li><li>Clear goals and success measures</li></ul><p class="from" style="margin-top:18px">Included in Growth &amp; Custom</p></div>
+  </section>
+  <section class="svc-detail" id="ui">
+    <div class="svc-detail-img rv"><img src="portfolio/ux-wireframing.jpg" alt="UI Design in Figma at ORKD" loading="lazy"></div>
+    <div class="rv d1"><h2 class="sec-label" style="margin-bottom:10px">UI Design in Figma</h2><h3>UI Design in Figma</h3><p>We move from sketches to Figma wireframes to polished, high-fidelity screens. You review and comment directly in Figma, and you receive a reusable design system for colors, type and components.</p><ul class="cs-list"><li>Low- and high-fidelity wireframes</li><li>Pixel-perfect desktop and mobile screens</li><li>Component library and style guide</li><li>Developer-ready hand-off</li></ul><p class="from" style="margin-top:18px">Design-only projects from $6,500</p></div>
+  </section>
+  <section class="svc-detail" id="test">
+    <div class="svc-detail-img rv"><img src="portfolio/ux-usability-testing.jpg" alt="Prototyping and Usability Testing at ORKD" loading="lazy"></div>
+    <div class="rv d1"><h2 class="sec-label" style="margin-bottom:10px">Prototyping &amp; Usability Testing</h2><h3>Prototyping &amp; Usability Testing</h3><p>Clickable Figma prototypes let you and your customers try the site before a single line of code is written. We watch real people use it, fix what trips them up, and test again.</p><ul class="cs-list"><li>Interactive Figma prototypes</li><li>Moderated usability sessions</li><li>Findings report with fixes</li><li>Iteration until tasks are easy</li></ul><p class="from" style="margin-top:18px">Included in Growth &amp; Custom</p></div>
+  </section>
+  <section class="svc-detail" id="a11y">
+    <div class="svc-detail-img rv"><img src="portfolio/ux-journey-mapping.jpg" alt="Accessibility and Redesigns at ORKD" loading="lazy"></div>
+    <div class="rv d1"><h2 class="sec-label" style="margin-bottom:10px">Accessibility &amp; Redesigns</h2><h3>Accessibility &amp; Redesigns</h3><p>We audit sites against WCAG 2.1 AA and fix color contrast, keyboard access, screen-reader labels and mobile navigation &mdash; or redesign outdated sites from the ground up.</p><ul class="cs-list"><li>Automated and manual WCAG 2.1 AA audit</li><li>Prioritized fix list</li><li>Remediation and re-testing</li><li>Full redesigns of dated sites</li></ul><p class="from" style="margin-top:18px">Audits from $2,500</p></div>
+  </section>
+  <section class="svc-detail" id="care">
+    <div class="svc-detail-img rv"><img src="portfolio/ux-final-presentation.jpg" alt="Website Care Plans at ORKD" loading="lazy"></div>
+    <div class="rv d1"><h2 class="sec-label" style="margin-bottom:10px">Website Care Plans</h2><h3>Website Care Plans</h3><p>After launch we keep your site secure, fast and current with monthly updates, backups, uptime checks and content changes, so you never have to worry about it.</p><ul class="cs-list"><li>Updates, backups and security checks</li><li>Content and photo changes</li><li>Speed and accessibility monitoring</li><li>Priority support</li></ul><p class="from" style="margin-top:18px">From $350/month</p></div>
+  </section>
+</div>
+<div class="sec-wrap sec-tight">
+  <div class="sec-label rv">Our Process</div>
+  <h2 class="sec-h2 rv d1">How a Project Comes Together</h2>
+  <div class="photo-strip"><figure class="rv"><img src="portfolio/ux-user-research.jpg" alt="User research & interviews" loading="lazy"><figcaption><small>01 Discover</small>User research & interviews</figcaption></figure><figure class="rv"><img src="portfolio/ux-journey-mapping.jpg" alt="Journey mapping" loading="lazy"><figcaption><small>02 Define</small>Journey mapping</figcaption></figure><figure class="rv"><img src="portfolio/ux-wireframing.jpg" alt="Sketches to Figma wireframes" loading="lazy"><figcaption><small>03 Wireframe</small>Sketches to Figma wireframes</figcaption></figure><figure class="rv"><img src="portfolio/ui-design-figma.jpg" alt="High-fidelity UI in Figma" loading="lazy"><figcaption><small>04 Design</small>High-fidelity UI in Figma</figcaption></figure><figure class="rv"><img src="portfolio/ux-usability-testing.jpg" alt="Usability testing on real devices" loading="lazy"><figcaption><small>05 Test</small>Usability testing on real devices</figcaption></figure><figure class="rv"><img src="portfolio/ux-final-presentation.jpg" alt="Review, build & launch" loading="lazy"><figcaption><small>06 Launch</small>Review, build & launch</figcaption></figure></div>
+</div>
+<section id="cta">
+  <div class="cta-glow"></div>
+  <h2 class="cta-h2 rv d1"><span class="line-a">Ready to Build</span><span class="line-b">Something Powerful?</span></h2>
+  <p class="cta-sub rv d2">Tell us about your website. You'll get a flat-rate quote and a clear plan within one business day.</p>
+  <div class="cta-btns rv d3">
+    <a href="contact.html" class="btn-glow"><span>Start Your Project</span></a>
+    <a href="tel:+19804221679" class="btn-outline">Call (980) 422-1679 &rarr;</a>
+  </div>
+</section>
+<footer>
+  <div class="ft-grid">
+    <div>
+      <img src="logo.png" alt="ORKD CORP" class="ft-logo-img" onerror="this.style.display='none'">
+      <p class="ft-about">Optimized. Responsive. Kinetic. Design. Websites researched, designed in Figma and built by hand to turn visitors into customers.</p>
+      <div class="ft-socials">
+        <a href="https://www.tiktok.com/@orkdshop" target="_blank" rel="noopener" class="ft-soc" aria-label="TikTok">TT</a>
+        <a href="mailto:info@orkdcorp.com" class="ft-soc" aria-label="Email">@</a>
+        <a href="tel:+19804221679" class="ft-soc" aria-label="Call">&#9990;</a>
+      </div>
+    </div>
+    <div>
+      <div class="ft-col-title">Services</div>
+      <ul class="ft-links">
+        <li><a href="services.html#web">Website Development</a></li>
+        <li><a href="services.html#ux">UX Research &amp; Strategy</a></li>
+        <li><a href="services.html#ui">UI Design in Figma</a></li>
+        <li><a href="services.html#test">Prototyping &amp; Testing</a></li>
+        <li><a href="services.html#a11y">Accessibility</a></li>
+        <li><a href="services.html#care">Website Care Plans</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="ft-col-title">Company</div>
+      <ul class="ft-links">
+        <li><a href="about.html">About ORKD</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="work/lavender-house-cleaning.html">Lavender House Cleaning</a></li>
+        <li><a href="work/gilded-petal-art.html">Gilded Petal Art</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="ft-col-title">Contact</div>
+      <ul class="ft-links">
+        <li><a href="mailto:info@orkdcorp.com">info@orkdcorp.com</a></li>
+        <li><a href="tel:+19804221679">(980) 422-1679</a></li>
+        <li><a href="https://www.tiktok.com/@orkdshop" target="_blank" rel="noopener">TikTok: @orkdshop</a></li>
+        <li><a href="contact.html">Get a Quote</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <p class="ft-copy">&copy; 2026 ORKD CORP. All rights reserved. | (980) 422-1679</p>
+    <div class="ft-legal">
+      <a href="policy.html">Privacy Policy</a>
+      <a href="policy.html">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js?v=3"></script>
+</body>
+</html>

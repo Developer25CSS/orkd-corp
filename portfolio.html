@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | ORKD CORP — Websites & UX/UI Design</title>
+<meta name="description" content="See websites designed in Figma and built by ORKD CORP, including Lavender House Cleaning and Gilded Petal Art.">
+<link rel="canonical" href="https://www.orkdcorp.com/portfolio.html">
+<meta property="og:title" content="Portfolio | ORKD CORP — Websites & UX/UI Design">
+<meta property="og:description" content="See websites designed in Figma and built by ORKD CORP, including Lavender House Cleaning and Gilded Petal Art.">
+<meta property="og:image" content="https://www.orkdcorp.com/portfolio/ux-team-workshop.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=3">
+</head>
+<body>
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+<canvas id="bgcanvas"></canvas>
+<nav id="nav">
+  <div class="nav-logo">
+    <a href="index.html" aria-label="ORKD CORP home"><img src="logo.png" alt="ORKD CORP" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+    <span style="display:none;font-family:'Orbitron',sans-serif;font-size:18px;font-weight:900;letter-spacing:4px;color:#00f5ff">O.R.K.D.</span></a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="portfolio.html" class="active" aria-current="page">Portfolio</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+  <a href="contact.html" class="nav-btn">Get Started</a>
+  <button class="hbg" id="hbg" aria-label="Open menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mob-menu" id="mob">
+  <a href="index.html" onclick="closeMob()">Home</a>
+  <a href="services.html" onclick="closeMob()">Services</a>
+  <a href="portfolio.html" onclick="closeMob()" class="active" aria-current="page">Portfolio</a>
+  <a href="pricing.html" onclick="closeMob()">Pricing</a>
+  <a href="about.html" onclick="closeMob()">About</a>
+  <a href="contact.html" onclick="closeMob()">Contact</a>
+  <a href="contact.html" onclick="closeMob()" style="color:#00f5ff">Get Started</a>
+</div>
+<header class="page-hero">
+  <div role="navigation" class="crumbs rv" aria-label="Breadcrumb"><a href="index.html">Home</a> / Portfolio</div><div class="sec-label rv">Portfolio</div>
+  <h1 class="sec-h2 rv d1">Selected Work</h1>
+  <p class="sec-p rv d2">Live websites researched, designed in Figma and built by ORKD. Tap a project for the full story, screenshots and a link to the live site.</p>
+</header>
+<div class="sec-wrap sec-tight">
+  <div class="proj-grid">
+    <a class="proj-card rv" href="work/lavender-house-cleaning.html">
+      <div class="proj-shot"><img src="portfolio/sites/lhc-home-desktop.jpg" alt="Lavender House Cleaning website on desktop" loading="lazy"><div class="proj-phone"><img src="portfolio/sites/lhc-home-phone.jpg" alt="" loading="lazy"></div></div>
+      <div class="proj-body"><div class="proj-tags"><span class="svc-tag">UX Research</span><span class="svc-tag">Figma</span><span class="svc-tag">Web Development</span><span class="svc-tag">Accessibility</span></div><h3 class="proj-title">Lavender House Cleaning</h3><p class="proj-desc">A premium cleaning company website with online booking, instant pricing, a cleaner hiring quiz and a staff dashboard.</p><span class="proj-more">View case study &rarr;</span></div>
+    </a>
+    <a class="proj-card rv" href="work/gilded-petal-art.html">
+      <div class="proj-shot"><img src="portfolio/sites/gpa-home-desktop.jpg" alt="Gilded Petal Art website on desktop" loading="lazy"><div class="proj-phone"><img src="portfolio/sites/gpa-home-phone.jpg" alt="" loading="lazy"></div></div>
+      <div class="proj-body"><div class="proj-tags"><span class="svc-tag">Web Design</span><span class="svc-tag">Portfolio</span><span class="svc-tag">E-commerce</span></div><h3 class="proj-title">Gilded Petal Art</h3><p class="proj-desc">An elegant online gallery and shop for an artist: 154 pieces across acrylic, photography, oil pastel and AI art.</p><span class="proj-more">View case study &rarr;</span></div>
+    </a>
+    <div class="proj-card archive rv">
+      <div class="proj-body"><div class="proj-tags"><span class="svc-tag">2011&ndash;2022</span><span class="svc-tag">Web Development</span></div><h3 class="proj-title">Earlier Client Websites</h3><p class="proj-desc">Before ORKD, our founder designed and built five client websites. Those businesses have since closed and the sites are offline, so they're not shown here. Details and references are available on request.</p><a class="proj-more" href="contact.html" style="text-decoration:none">Ask about past work &rarr;</a></div>
+    </div>
+  </div>
+</div>
+<div class="sec-wrap sec-tight">
+  <div class="sec-label rv">Inside the Process</div>
+  <h2 class="sec-h2 rv d1">How Every Project Is Made</h2>
+  <p class="sec-p rv d2">Each site moves through the same proven UX process &mdash; from research to a tested Figma prototype to a hand-built launch.</p>
+  <div class="photo-strip"><figure class="rv"><img src="portfolio/ux-user-research.jpg" alt="User research & interviews" loading="lazy"><figcaption><small>01 Discover</small>User research & interviews</figcaption></figure><figure class="rv"><img src="portfolio/ux-journey-mapping.jpg" alt="Journey mapping" loading="lazy"><figcaption><small>02 Define</small>Journey mapping</figcaption></figure><figure class="rv"><img src="portfolio/ux-wireframing.jpg" alt="Sketches to Figma wireframes" loading="lazy"><figcaption><small>03 Wireframe</small>Sketches to Figma wireframes</figcaption></figure><figure class="rv"><img src="portfolio/ui-design-figma.jpg" alt="High-fidelity UI in Figma" loading="lazy"><figcaption><small>04 Design</small>High-fidelity UI in Figma</figcaption></figure><figure class="rv"><img src="portfolio/ux-usability-testing.jpg" alt="Usability testing on real devices" loading="lazy"><figcaption><small>05 Test</small>Usability testing on real devices</figcaption></figure><figure class="rv"><img src="portfolio/ux-final-presentation.jpg" alt="Review, build & launch" loading="lazy"><figcaption><small>06 Launch</small>Review, build & launch</figcaption></figure></div>
+</div>
+<section id="cta">
+  <div class="cta-glow"></div>
+  <h2 class="cta-h2 rv d1"><span class="line-a">Ready to Build</span><span class="line-b">Something Powerful?</span></h2>
+  <p class="cta-sub rv d2">Tell us about your website. You'll get a flat-rate quote and a clear plan within one business day.</p>
+  <div class="cta-btns rv d3">
+    <a href="contact.html" class="btn-glow"><span>Start Your Project</span></a>
+    <a href="tel:+19804221679" class="btn-outline">Call (980) 422-1679 &rarr;</a>
+  </div>
+</section>
+<footer>
+  <div class="ft-grid">
+    <div>
+      <img src="logo.png" alt="ORKD CORP" class="ft-logo-img" onerror="this.style.display='none'">
+      <p class="ft-about">Optimized. Responsive. Kinetic. Design. Websites researched, designed in Figma and built by hand to turn visitors into customers.</p>
+      <div class="ft-socials">
+        <a href="https://www.tiktok.com/@orkdshop" target="_blank" rel="noopener" class="ft-soc" aria-label="TikTok">TT</a>
+        <a href="mailto:info@orkdcorp.com" class="ft-soc" aria-label="Email">@</a>
+        <a href="tel:+19804221679" class="ft-soc" aria-label="Call">&#9990;</a>
+      </div>
+    </div>
+    <div>
+      <div class="ft-col-title">Services</div>
+      <ul class="ft-links">
+        <li><a href="services.html#web">Website Development</a></li>
+        <li><a href="services.html#ux">UX Research &amp; Strategy</a></li>
+        <li><a href="services.html#ui">UI Design in Figma</a></li>
+        <li><a href="services.html#test">Prototyping &amp; Testing</a></li>
+        <li><a href="services.html#a11y">Accessibility</a></li>
+        <li><a href="services.html#care">Website Care Plans</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="ft-col-title">Company</div>
+      <ul class="ft-links">
+        <li><a href="about.html">About ORKD</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="work/lavender-house-cleaning.html">Lavender House Cleaning</a></li>
+        <li><a href="work/gilded-petal-art.html">Gilded Petal Art</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="ft-col-title">Contact</div>
+      <ul class="ft-links">
+        <li><a href="mailto:info@orkdcorp.com">info@orkdcorp.com</a></li>
+        <li><a href="tel:+19804221679">(980) 422-1679</a></li>
+        <li><a href="https://www.tiktok.com/@orkdshop" target="_blank" rel="noopener">TikTok: @orkdshop</a></li>
+        <li><a href="contact.html">Get a Quote</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <p class="ft-copy">&copy; 2026 ORKD CORP. All rights reserved. | (980) 422-1679</p>
+    <div class="ft-legal">
+      <a href="policy.html">Privacy Policy</a>
+      <a href="policy.html">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js?v=3"></script>
+</body>
+</html>
