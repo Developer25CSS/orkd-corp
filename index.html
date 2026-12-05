@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=4">
+<link rel="stylesheet" href="css/site.css?v=5">
 </head>
 <body>
 <div id="cur-dot"></div>
@@ -25,20 +25,20 @@
   </div>
   <ul class="nav-links">
     <li><a href="index.html" class="active" aria-current="page">Home</a></li>
-    <li><a href="services.html">Services</a></li>
+    <li><a href="capabilities.html">Capabilities</a></li>
     <li><a href="portfolio.html">Portfolio</a></li>
     <li><a href="pricing.html">Pricing</a></li>
-    <li><a href="about.html">About</a></li>
+    <li><a href="about.html">Company</a></li>
   </ul>
   <a href="contact.html" class="nav-btn">Get Started</a>
   <button class="hbg" id="hbg" aria-label="Open menu"><span></span><span></span><span></span></button>
 </nav>
 <div class="mob-menu" id="mob">
   <a href="index.html" onclick="closeMob()" class="active" aria-current="page">Home</a>
-  <a href="services.html" onclick="closeMob()">Services</a>
+  <a href="capabilities.html" onclick="closeMob()">Capabilities</a>
   <a href="portfolio.html" onclick="closeMob()">Portfolio</a>
   <a href="pricing.html" onclick="closeMob()">Pricing</a>
-  <a href="about.html" onclick="closeMob()">About</a>
+  <a href="about.html" onclick="closeMob()">Company</a>
   <a href="contact.html" onclick="closeMob()">Contact</a>
   <a href="contact.html" onclick="closeMob()" style="color:#00f5ff">Get Started</a>
 </div>
@@ -56,16 +56,16 @@
     <span class="h1-line2">DOMINATE.</span>
     <span class="h1-sub">O.R.K.D. CORP -- www.orkdcorp.com</span>
   </h1>
-  <p class="hero-p">ORKD CORP transforms businesses through <strong>bold branding</strong>, precision UX/UI design in Figma, and full-stack website development that drives results.</p>
+  <p class="hero-p">ORKD CORP is a Colorado <strong>technology company</strong> that researches, designs in Figma and engineers the websites and platforms small businesses run on &mdash; booking, payments, hiring and more.</p>
   <div class="hero-btns">
     <a href="contact.html" class="btn-glow"><span>Start Your Project</span></a>
     <a href="portfolio.html" class="btn-outline">View Our Work &rarr;</a>
   </div>
   <div class="hero-stats">
-    <div><span class="stat-n">200+</span><span class="stat-l">Brands Transformed</span></div>
-    <div><span class="stat-n">98%</span><span class="stat-l">Client Satisfaction</span></div>
-    <div><span class="stat-n">72hr</span><span class="stat-l">Avg. Turnaround</span></div>
-    <div><span class="stat-n">12+</span><span class="stat-l">Years Experience</span></div>
+    <div><span class="stat-n">15</span><span class="stat-l">Years Building for the Web</span></div>
+    <div><span class="stat-n">7</span><span class="stat-l">Client Websites Launched</span></div>
+    <div><span class="stat-n">2</span><span class="stat-l">Live Client Platforms</span></div>
+    <div><span class="stat-n">AA</span><span class="stat-l">WCAG 2.1 Accessibility</span></div>
   </div>
   <div class="scroll-hint" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
     <span>SCROLL</span><div class="scroll-line"></div>
@@ -129,6 +129,18 @@
   </div>
   <div style="text-align:center;margin-top:48px" class="rv"><a href="portfolio.html" class="btn-glow"><span>See the Full Portfolio</span></a></div>
 </div>
+<div class="sec-wrap sec-tight" id="technology">
+  <div class="sec-label rv">Technology</div>
+  <h2 class="sec-h2 rv d1">More Than Websites. Platforms.</h2>
+  <p class="sec-p rv d2">We engineer the systems behind the screen &mdash; proven in production for real businesses.</p>
+  <div class="addon-grid">
+    <div class="addon rv"><h3>Instant Pricing Engines</h3><p>Customers build a quote and see their price in seconds.</p></div>
+    <div class="addon rv d1"><h3>Booking &amp; Payments</h3><p>Online scheduling and secure checkout, no phone tag.</p></div>
+    <div class="addon rv d2"><h3>Hiring Automation</h3><p>Applicant screening quizzes, dashboards and onboarding email.</p></div>
+    <div class="addon rv d3"><h3>Cloud &amp; Edge APIs</h3><p>Serverless back ends, databases and automated deployment.</p></div>
+  </div>
+  <div style="text-align:center;margin-top:40px" class="rv"><a href="capabilities.html" class="btn-outline">See All Capabilities &rarr;</a></div>
+</div>
 <div class="sec-wrap" id="process">
   <div class="sec-label rv">How It Works</div>
   <h2 class="sec-h2 rv d1">From Research to Launch in 4 Steps</h2>
@@ -139,32 +151,6 @@
     <div class="proc-step rv d3" style="--sc:#4B0082"><div class="proc-num">04</div><div class="proc-body"><h3 class="proc-title">Build, Launch &amp; Support</h3><p class="proc-desc">We hand-code a fast, accessible, mobile-first site, launch it, and stay on call with support and care plans.</p></div></div>
   </div>
 </div>
-<section id="work">
-  <div class="work-hd">
-    <div class="sec-label rv">Portfolio</div>
-    <h2 class="sec-h2 rv d1">Work That Speaks for Itself</h2>
-    <div class="portfolio-filter rv d2">
-      <button class="pf-btn active" onclick="filterWork('all',this)">All Work</button>
-      <button class="pf-btn" onclick="filterWork('brand',this)">Branding</button>
-      <button class="pf-btn" onclick="filterWork('web',this)">Web</button>
-      <button class="pf-btn" onclick="filterWork('app',this)">Apps</button>
-    </div>
-  </div>
-  <div class="work-grid" id="workGrid">
-    <div class="w-item rv" data-cat="brand"><img src="portfolio/ux-ideation-sketching.jpg" alt="UX team sketching layout ideas at the studio table" loading="lazy" width="772" height="568"><div class="w-ov"><span class="w-cat">Brand Identity</span><div class="w-title">Apex Financial Group</div><div class="w-desc">Complete brand overhaul — logo, guidelines, collateral</div></div><div class="w-arr">&rarr;</div></div>
-    <div class="w-item rv d1" data-cat="web"><img src="portfolio/ui-design-figma.jpg" alt="Designers building website screens in Figma" loading="lazy" width="772" height="568"><div class="w-ov"><span class="w-cat">Web Design</span><div class="w-title">Luminary Real Estate</div><div class="w-desc">High-conversion property platform with custom CMS</div></div><div class="w-arr">&rarr;</div></div>
-    <div class="w-item rv d2" data-cat="app"><img src="portfolio/ux-usability-testing.jpg" alt="Usability test of a mobile app prototype on a phone" loading="lazy" width="772" height="568"><div class="w-ov"><span class="w-cat">App Development</span><div class="w-title">PulseFit Health App</div><div class="w-desc">iOS &amp; Android fitness tracking with AI coaching</div></div><div class="w-arr">&rarr;</div></div>
-    <div class="w-item rv d1" data-cat="brand"><img src="portfolio/ux-user-research.jpg" alt="UX team discussing user research findings" loading="lazy" width="772" height="568"><div class="w-ov"><span class="w-cat">Corporate Rebrand</span><div class="w-title">NexaTech Solutions</div><div class="w-desc">Full corporate identity system for 200-person tech firm</div></div><div class="w-arr">&rarr;</div></div>
-    <div class="w-item rv d3" data-cat="web"><img src="portfolio/ux-journey-mapping.jpg" alt="Designer mapping the user journey on a sticky-note wall" loading="lazy" width="772" height="568"><div class="w-ov"><span class="w-cat">UI/UX Design</span><div class="w-title">ClearPath Dashboard</div><div class="w-desc">SaaS analytics platform — full UX research to launch</div></div><div class="w-arr">&rarr;</div></div>
-    <div class="w-item rv" data-cat="brand"><img src="portfolio/ux-wireframing.jpg" alt="Team drawing wireframes on paper and in Figma" loading="lazy" width="772" height="568"><div class="w-ov"><span class="w-cat">Logo Design</span><div class="w-title">Solstice Hospitality</div><div class="w-desc">Luxury hotel brand mark and full identity system</div></div><div class="w-arr">&rarr;</div></div>
-    <div class="w-item rv d1" data-cat="app"><img src="portfolio/ux-final-presentation.jpg" alt="Presenting the finished app design to the client" loading="lazy" width="772" height="568"><div class="w-ov"><span class="w-cat">App Development</span><div class="w-title">DeliverNow Platform</div><div class="w-desc">On-demand delivery app — 50K users in first 90 days</div></div><div class="w-arr">&rarr;</div></div>
-    <div class="w-item rv d1" data-cat="web"><img src="portfolio/ux-iteration.jpg" alt="Team reviewing wireframes together on a laptop" loading="lazy" width="772" height="568"><div class="w-ov"><span class="w-cat">Our Process</span><div class="w-title">Iterate &amp; Refine</div><div class="w-desc">Feedback rounds in Figma until every screen is right</div></div><div class="w-arr">&rarr;</div></div>
-    <div class="w-item rv d2" data-cat="app"><img src="portfolio/ux-team-workshop.jpg" alt="Team reviewing Figma screens and wireframes together" loading="lazy" width="1200" height="904"><div class="w-ov"><span class="w-cat">Our Process</span><div class="w-title">Prototype &amp; Hand-off</div><div class="w-desc">Clickable Figma prototypes, then a pixel-perfect build</div></div><div class="w-arr">&rarr;</div></div>
-  </div>
-  <div class="view-more-wrap rv">
-    <a href="contact.html" class="btn-outline">Start Your Project &rarr;</a>
-  </div>
-</section>
 <!-- ============ WHY US ============ -->
 <div class="sec-wrap" id="why">
   <div class="why-inner">
@@ -187,34 +173,6 @@
   </div>
 </div>
 
-<section id="testimonials">
-  <div class="test-inner">
-    <div class="sec-label rv">200+ Happy Clients</div>
-    <h2 class="sec-h2 rv d1">Real Clients.<br>Real Results.</h2>
-    <div class="test-grid">
-      <div class="t-card rv"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">ORKD repositioned our entire company. We closed our biggest deal six weeks after launch. The new brand opened doors we did not know existed.</p><div class="t-auth"><div class="t-av">MR</div><div><div class="t-name">Marcus Reynolds</div><div class="t-role">CEO, Reynolds Capital Group</div></div></div></div>
-      <div class="t-card rv d1"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Brief on Monday, logo concept by Wednesday. Better than anything I imagined. The speed is insane. The quality is even more insane.</p><div class="t-auth"><div class="t-av">JT</div><div><div class="t-name">Jordan Torres</div><div class="t-role">Founder, Apex Health Solutions</div></div></div></div>
-      <div class="t-card rv d2"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">App from concept to launch in 8 weeks. Flawless UX, zero crashes, retention metrics 40% above industry average. ORKD is the real deal.</p><div class="t-auth"><div class="t-av">AP</div><div><div class="t-name">Alicia Park</div><div class="t-role">CTO, NovaTech Platforms</div></div></div></div>
-      <div class="t-card rv d2"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Our website traffic tripled in 60 days after ORKD rebuilt our digital presence. The ROI speaks for itself.</p><div class="t-auth"><div class="t-av">KB</div><div><div class="t-name">Kevin Brooks</div><div class="t-role">CMO, Luminary Real Estate</div></div></div></div>
-      <div class="t-card rv d3"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">They redesigned our entire nonprofit brand in two weeks. Donors noticed immediately. Our annual giving increased 35% that year.</p><div class="t-auth"><div class="t-av">TS</div><div><div class="t-name">Tamara Scott</div><div class="t-role">Director, Community First Initiative</div></div></div></div>
-    </div>
-    <div class="test-more-wrap">
-      <button class="btn-outline" onclick="toggleTestimonials(this)">Show More Client Reviews &#9660;</button>
-      <div class="test-dropdown" id="testMore">
-        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">ORKD built our e-commerce platform from scratch. Sales went from $0 to $180K in the first quarter post-launch.</p><div class="t-auth"><div class="t-av">RL</div><div><div class="t-name">Rachel Lee</div><div class="t-role">Founder, Luxe Beauty Co.</div></div></div></div>
-        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Professional, fast, and absolutely brilliant. They understood our vision better than we did and executed flawlessly.</p><div class="t-auth"><div class="t-av">CM</div><div><div class="t-name">Carlos Martinez</div><div class="t-role">CEO, BuildRight Construction</div></div></div></div>
-        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Our rebrand was overdue by years. ORKD made the process painless and the result was beyond what we envisioned.</p><div class="t-auth"><div class="t-av">SW</div><div><div class="t-name">Samuel Wright</div><div class="t-role">President, Wright &amp; Associates Law</div></div></div></div>
-        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Every single deliverable came in on time and above expectations. I have never worked with a more professional team.</p><div class="t-auth"><div class="t-av">AH</div><div><div class="t-name">Amanda Hayes</div><div class="t-role">Marketing Director, SolarEdge Tech</div></div></div></div>
-        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">ORKD designed our app UI and it won a regional design award. Our users constantly compliment how intuitive it feels.</p><div class="t-auth"><div class="t-av">NP</div><div><div class="t-name">Nathan Price</div><div class="t-role">CTO, ClearPath Analytics</div></div></div></div>
-        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">As a 501c3 we needed a brand that communicated trust and impact. ORKD nailed it on the first concept round.</p><div class="t-auth"><div class="t-av">LG</div><div><div class="t-name">Linda Green</div><div class="t-role">Executive Director, Hope Rising</div></div></div></div>
-        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Hired ORKD for logo design and ended up getting a full brand system that transformed how people perceive us.</p><div class="t-auth"><div class="t-av">BT</div><div><div class="t-name">Bryan Thompson</div><div class="t-role">Owner, Thompson Financial</div></div></div></div>
-        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">The website ORKD built loads in under 2 seconds, ranks on page one, and converts at 8%. Incredible work.</p><div class="t-auth"><div class="t-av">JM</div><div><div class="t-name">Jennifer Mills</div><div class="t-role">CEO, MillsPro Consulting</div></div></div></div>
-        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">Launching a startup is stressful. ORKD made the brand and website the easiest part of the whole process.</p><div class="t-auth"><div class="t-av">EK</div><div><div class="t-name">Elena Kim</div><div class="t-role">Founder, KimTech Ventures</div></div></div></div>
-        <div class="t-card"><div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span class="t-quote">"</span><p class="t-text">We rebranded with ORKD after 15 years in business. Best decision we ever made. Revenue up 22% the following year.</p><div class="t-auth"><div class="t-av">GF</div><div><div class="t-name">Gary Foster</div><div class="t-role">CEO, Foster &amp; Sons Manufacturing</div></div></div></div>
-      </div>
-    </div>
-  </div>
-</section>
 <div class="sec-wrap" id="pricing">
   <div class="sec-label rv">Investment</div>
   <h2 class="sec-h2 rv d1">Flat-Rate Pricing.<br>No Surprises.</h2>
@@ -272,12 +230,14 @@
     <div>
       <div class="ft-col-title">Company</div>
       <ul class="ft-links">
-        <li><a href="about.html">About ORKD</a></li>
+        <li><a href="about.html">Company</a></li>
+        <li><a href="capabilities.html">Capabilities</a></li>
+        <li><a href="services.html">Services</a></li>
         <li><a href="portfolio.html">Portfolio</a></li>
         <li><a href="work/lavender-house-cleaning.html">Lavender House Cleaning</a></li>
         <li><a href="work/gilded-petal-art.html">Gilded Petal Art</a></li>
         <li><a href="pricing.html">Pricing</a></li>
-        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="about.html#partner">Partner With Us</a></li>
       </ul>
     </div>
     <div>
@@ -298,6 +258,6 @@
     </div>
   </div>
 </footer>
-<script src="js/site.js?v=4"></script>
+<script src="js/site.js?v=5"></script>
 </body>
 </html>

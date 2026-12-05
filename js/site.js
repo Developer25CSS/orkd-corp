@@ -81,3 +81,6 @@ document.addEventListener('mousemove',function(e){var xr=(e.clientX/window.inner
   }
   tick(); setInterval(tick,1000);
 })();
+
+(function(){var f=document.getElementById('contactForm'); if(!f||!/[?&]topic=partner/.test(location.search)) return;
+  var sel=f.querySelector('[name=service]'); if(sel){[].forEach.call(sel.options,function(o){if(/Partnership/.test(o.text)) sel.value=o.value;});}})();
