@@ -9,15 +9,14 @@
 <meta property="og:title" content="Capabilities | ORKD CORP — UX, Figma Design, Engineering & Cloud">
 <meta property="og:description" content="ORKD CORP capabilities: UX research, UI/UX design in Figma, web and application engineering, cloud and serverless platforms, automation, payments and WCAG accessibility.">
 <meta property="og:image" content="https://www.orkdcorp.com/portfolio/ux-team-workshop.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=5">
+<link rel="stylesheet" href="css/fonts.css?v=1">
+<link rel="stylesheet" href="css/site.css?v=6">
 </head>
 <body>
-<div id="cur-dot"></div>
-<div id="cur-ring"></div>
-<canvas id="bgcanvas"></canvas>
+<a class="skip" href="#main">Skip to main content</a>
+<div id="cur-dot" aria-hidden="true"></div>
+<div id="cur-ring" aria-hidden="true"></div>
+<canvas id="bgcanvas" aria-hidden="true"></canvas>
 <nav id="nav">
   <div class="nav-logo">
     <a href="index.html" aria-label="ORKD CORP home"><img src="logo.png" alt="ORKD CORP" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
@@ -42,6 +41,7 @@
   <a href="contact.html" onclick="closeMob()">Contact</a>
   <a href="contact.html" onclick="closeMob()" style="color:#00f5ff">Get Started</a>
 </div>
+<main id="main" tabindex="-1">
 <header class="page-hero">
   <div role="navigation" class="crumbs rv" aria-label="Breadcrumb"><a href="index.html">Home</a> / Capabilities</div><div class="sec-label rv">Capabilities</div>
   <h1 class="sec-h2 rv d1">Full-Stack Technology Capabilities</h1>
@@ -66,7 +66,7 @@
     <h3>NAICS Codes</h3><ul><li>541511 &middot; Custom Computer Programming</li><li>541512 &middot; Computer Systems Design</li><li>541430 &middot; Graphic Design Services</li><li>518210 &middot; Web Hosting &amp; Related Services</li></ul></div>
   </div>
 </div></div>
-<div class="sec-wrap sec-tight"><div class="sec-label rv">Delivery</div><h2 class="sec-h2 rv d1">How We Deliver</h2><div class="photo-strip"><figure class="rv"><img src="portfolio/ux-user-research.jpg" alt="User research & interviews" loading="lazy"><figcaption><small>01 Discover</small>User research & interviews</figcaption></figure><figure class="rv"><img src="portfolio/ux-journey-mapping.jpg" alt="Journey mapping" loading="lazy"><figcaption><small>02 Define</small>Journey mapping</figcaption></figure><figure class="rv"><img src="portfolio/ux-wireframing.jpg" alt="Sketches to Figma wireframes" loading="lazy"><figcaption><small>03 Wireframe</small>Sketches to Figma wireframes</figcaption></figure><figure class="rv"><img src="portfolio/ui-design-figma.jpg" alt="High-fidelity UI in Figma" loading="lazy"><figcaption><small>04 Design</small>High-fidelity UI in Figma</figcaption></figure><figure class="rv"><img src="portfolio/ux-usability-testing.jpg" alt="Usability testing on real devices" loading="lazy"><figcaption><small>05 Test</small>Usability testing on real devices</figcaption></figure><figure class="rv"><img src="portfolio/ux-final-presentation.jpg" alt="Review, build & launch" loading="lazy"><figcaption><small>06 Launch</small>Review, build & launch</figcaption></figure></div></div>
+<div class="sec-wrap sec-tight"><div class="sec-label rv">Delivery</div><h2 class="sec-h2 rv d1">How We Deliver</h2><div class="photo-strip"><figure class="rv"><img src="portfolio/ux-user-research.jpg" alt="User research & interviews" loading="lazy"><figcaption><small>01 Discover</small>User research & interviews</figcaption></figure><figure class="rv"><img src="portfolio/ux-journey-mapping.jpg" alt="Journey mapping" loading="lazy"><figcaption><small>02 Define</small>Journey mapping</figcaption></figure><figure class="rv"><img src="portfolio/ux-wireframing.jpg" alt="Sketches to Figma wireframes" loading="lazy"><figcaption><small>03 Wireframe</small>Sketches to Figma wireframes</figcaption></figure><figure class="rv"><img src="portfolio/ui-design-figma.jpg" alt="High-fidelity UI in Figma" loading="lazy"><figcaption><small>04 Design</small>High-fidelity UI in Figma</figcaption></figure><figure class="rv"><img src="portfolio/ux-usability-testing.jpg" alt="Usability testing on real devices" loading="lazy"><figcaption><small>05 Test</small>Usability testing on real devices</figcaption></figure><figure class="rv"><img src="portfolio/ux-final-presentation.jpg" alt="Review, build & launch" loading="lazy"><figcaption><small>06 Launch</small>Review, build & launch</figcaption></figure></div><p class="photo-note">Images are illustrations of our process, not photos of client sessions.</p></div>
 <section id="cta">
   <div class="cta-glow"></div>
   <h2 class="cta-h2 rv d1"><span class="line-a">Ready to Build</span><span class="line-b">Something Powerful?</span></h2>
@@ -76,15 +76,16 @@
     <a href="tel:+19804221679" class="btn-outline">Call (980) 422-1679 &rarr;</a>
   </div>
 </section>
+</main>
 <footer>
   <div class="ft-grid">
     <div>
       <img src="logo.png" alt="ORKD CORP" class="ft-logo-img" onerror="this.style.display='none'">
       <p class="ft-about">Optimized. Responsive. Kinetic. Design. Websites researched, designed in Figma and built by hand to turn visitors into customers.</p>
       <div class="ft-socials">
-        <a href="https://www.tiktok.com/@orkdshop" target="_blank" rel="noopener" class="ft-soc" aria-label="TikTok">TT</a>
-        <a href="mailto:info@orkdcorp.com" class="ft-soc" aria-label="Email">@</a>
-        <a href="tel:+19804221679" class="ft-soc" aria-label="Call">&#9990;</a>
+        <a href="https://www.tiktok.com/@orkdshop" target="_blank" rel="noopener" class="ft-soc" aria-label="TikTok"><span class="ic" data-i="TT" aria-hidden="true"></span></a>
+        <a href="mailto:info@orkdcorp.com" class="ft-soc" aria-label="Email"><span class="ic" data-i="@" aria-hidden="true"></span></a>
+        <a href="tel:+19804221679" class="ft-soc" aria-label="Call"><span class="ic" data-i="&#9990;" aria-hidden="true"></span></a>
       </div>
     </div>
     <div>
@@ -124,11 +125,14 @@
   <div class="ft-bottom">
     <p class="ft-copy">&copy; 2026 ORKD CORP. All rights reserved. | (980) 422-1679</p>
     <div class="ft-legal">
-      <a href="policy.html">Privacy Policy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="privacy.html#cookies">Cookie Notice</a>
       <a href="policy.html">Terms of Service</a>
+      <a href="policy.html#refunds">Refund Policy</a>
+      <button type="button" class="motion-btn" id="motionBtn">Pause background motion</button>
     </div>
   </div>
 </footer>
-<script src="js/site.js?v=5"></script>
+<script src="js/site.js?v=6"></script>
 </body>
 </html>

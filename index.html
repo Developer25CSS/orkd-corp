@@ -9,15 +9,14 @@
 <meta property="og:title" content="ORKD CORP | Website Development & UX/UI Design in Figma">
 <meta property="og:description" content="ORKD CORP researches, designs in Figma and builds fast, accessible websites. Website development, UX/UI design, prototyping and care plans. Call (980) 422-1679.">
 <meta property="og:image" content="https://www.orkdcorp.com/portfolio/ux-team-workshop.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=5">
+<link rel="stylesheet" href="css/fonts.css?v=1">
+<link rel="stylesheet" href="css/site.css?v=6">
 </head>
 <body>
-<div id="cur-dot"></div>
-<div id="cur-ring"></div>
-<canvas id="bgcanvas"></canvas>
+<a class="skip" href="#main">Skip to main content</a>
+<div id="cur-dot" aria-hidden="true"></div>
+<div id="cur-ring" aria-hidden="true"></div>
+<canvas id="bgcanvas" aria-hidden="true"></canvas>
 <nav id="nav">
   <div class="nav-logo">
     <a href="index.html" aria-label="ORKD CORP home"><img src="logo.png" alt="ORKD CORP" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
@@ -42,6 +41,7 @@
   <a href="contact.html" onclick="closeMob()">Contact</a>
   <a href="contact.html" onclick="closeMob()" style="color:#00f5ff">Get Started</a>
 </div>
+<main id="main" tabindex="-1">
 <section id="hero">
   <div class="hero-glow g1"></div>
   <div class="hero-glow g2"></div>
@@ -65,7 +65,7 @@
     <div><span class="stat-n">15</span><span class="stat-l">Years Building for the Web</span></div>
     <div><span class="stat-n">7</span><span class="stat-l">Client Websites Launched</span></div>
     <div><span class="stat-n">2</span><span class="stat-l">Live Client Platforms</span></div>
-    <div><span class="stat-n">AA</span><span class="stat-l">WCAG 2.1 Accessibility</span></div>
+    <div><span class="stat-n">AA</span><span class="stat-l">WCAG 2.1 Design Standard</span></div>
   </div>
   <div class="scroll-hint" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
     <span>SCROLL</span><div class="scroll-line"></div>
@@ -188,12 +188,12 @@
   <div class="sec-label rv">FAQ</div>
   <h2 class="sec-h2 rv d1">Questions Answered.<br>Doubts Eliminated.</h2>
   <div class="faq-list">
-    <div class="f-item rv"><div class="f-q">How long does a website take?<div class="f-icon">+</div></div><div class="f-a">A Launch site takes 2&ndash;4 weeks. Growth projects with full UX research, Figma design and testing take 6&ndash;8 weeks. Custom platforms usually take 10 weeks or more.</div></div>
-    <div class="f-item rv d1"><div class="f-q">Do I own all files and rights to my designs?<div class="f-icon">+</div></div><div class="f-a">Yes. Upon final payment you receive full IP ownership and all source files including Illustrator, Figma, PNG and SVG exports. We retain no rights to your work.</div></div>
-    <div class="f-item rv"><div class="f-q">Do you work with small businesses or only corporations?<div class="f-icon">+</div></div><div class="f-a">Both. Our Launch tier was built for small businesses and solopreneurs. Bold design and professional strategy are necessities for every business at every level.</div></div>
-    <div class="f-item rv d1"><div class="f-q">What does Full Stack Web Development include?<div class="f-icon">+</div></div><div class="f-a">Everything from front-end design to back-end development, database architecture, API integrations, hosting setup, and deployment. We build complete web applications not just pretty websites.</div></div>
-    <div class="f-item rv d2"><div class="f-q">How does app development work?<div class="f-icon">+</div></div><div class="f-a">Discovery sprint, UX design, development sprints, QA, then launch. All apps are cross-platform and include 90 days of post-launch support.</div></div>
-    <div class="f-item rv d3"><div class="f-q">How do I get started?<div class="f-icon">+</div></div><div class="f-a">Use the <a href="contact.html" style="color:var(--cyan)">contact form</a>, email info@orkdcorp.com or call (980) 422-1679. We reply within one business day. No obligation, no sales pressure.</div></div>
+    <div class="f-item rv"><button type="button" class="f-q" aria-expanded="false">How long does a website take?<span class="f-icon" aria-hidden="true">+</span></button><div class="f-a">A Launch site takes 2&ndash;4 weeks. Growth projects with full UX research, Figma design and testing take 6&ndash;8 weeks. Custom platforms usually take 10 weeks or more.</div></div>
+    <div class="f-item rv d1"><button type="button" class="f-q" aria-expanded="false">Do I own all files and rights to my designs?<span class="f-icon" aria-hidden="true">+</span></button><div class="f-a">Yes. Upon final payment you receive full IP ownership and all source files including Illustrator, Figma, PNG and SVG exports. We may show finished work in our portfolio unless you ask us not to. Third-party items such as fonts keep their own licenses.</div></div>
+    <div class="f-item rv"><button type="button" class="f-q" aria-expanded="false">Do you work with small businesses or only corporations?<span class="f-icon" aria-hidden="true">+</span></button><div class="f-a">Both. Our Launch tier was built for small businesses and solopreneurs. Bold design and professional strategy are necessities for every business at every level.</div></div>
+    <div class="f-item rv d1"><button type="button" class="f-q" aria-expanded="false">What does Full Stack Web Development include?<span class="f-icon" aria-hidden="true">+</span></button><div class="f-a">Everything from front-end design to back-end development, database architecture, API integrations, hosting setup, and deployment. We build complete web applications not just pretty websites.</div></div>
+    <div class="f-item rv d2"><button type="button" class="f-q" aria-expanded="false">How does app development work?<span class="f-icon" aria-hidden="true">+</span></button><div class="f-a">Discovery sprint, UX design, development sprints, QA, then launch. All apps are cross-platform and include 90 days of post-launch support.</div></div>
+    <div class="f-item rv d3"><button type="button" class="f-q" aria-expanded="false">How do I get started?<span class="f-icon" aria-hidden="true">+</span></button><div class="f-a">Use the <a href="contact.html" style="color:var(--cyan)">contact form</a>, email info@orkdcorp.com or call (980) 422-1679. We reply within one business day. No obligation, no sales pressure.</div></div>
   </div>
 </div>
 <section id="cta">
@@ -205,15 +205,16 @@
     <a href="tel:+19804221679" class="btn-outline">Call (980) 422-1679 &rarr;</a>
   </div>
 </section>
+</main>
 <footer>
   <div class="ft-grid">
     <div>
       <img src="logo.png" alt="ORKD CORP" class="ft-logo-img" onerror="this.style.display='none'">
       <p class="ft-about">Optimized. Responsive. Kinetic. Design. Websites researched, designed in Figma and built by hand to turn visitors into customers.</p>
       <div class="ft-socials">
-        <a href="https://www.tiktok.com/@orkdshop" target="_blank" rel="noopener" class="ft-soc" aria-label="TikTok">TT</a>
-        <a href="mailto:info@orkdcorp.com" class="ft-soc" aria-label="Email">@</a>
-        <a href="tel:+19804221679" class="ft-soc" aria-label="Call">&#9990;</a>
+        <a href="https://www.tiktok.com/@orkdshop" target="_blank" rel="noopener" class="ft-soc" aria-label="TikTok"><span class="ic" data-i="TT" aria-hidden="true"></span></a>
+        <a href="mailto:info@orkdcorp.com" class="ft-soc" aria-label="Email"><span class="ic" data-i="@" aria-hidden="true"></span></a>
+        <a href="tel:+19804221679" class="ft-soc" aria-label="Call"><span class="ic" data-i="&#9990;" aria-hidden="true"></span></a>
       </div>
     </div>
     <div>
@@ -253,11 +254,14 @@
   <div class="ft-bottom">
     <p class="ft-copy">&copy; 2026 ORKD CORP. All rights reserved. | (980) 422-1679</p>
     <div class="ft-legal">
-      <a href="policy.html">Privacy Policy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="privacy.html#cookies">Cookie Notice</a>
       <a href="policy.html">Terms of Service</a>
+      <a href="policy.html#refunds">Refund Policy</a>
+      <button type="button" class="motion-btn" id="motionBtn">Pause background motion</button>
     </div>
   </div>
 </footer>
-<script src="js/site.js?v=5"></script>
+<script src="js/site.js?v=6"></script>
 </body>
 </html>

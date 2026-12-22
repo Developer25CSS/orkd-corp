@@ -9,15 +9,14 @@
 <meta property="og:title" content="Company | ORKD CORP — Colorado Technology Company">
 <meta property="og:description" content="ORKD CORP is a Colorado technology company that researches, designs and engineers websites and operations platforms for small and growing businesses.">
 <meta property="og:image" content="https://www.orkdcorp.com/portfolio/ux-team-workshop.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=5">
+<link rel="stylesheet" href="css/fonts.css?v=1">
+<link rel="stylesheet" href="css/site.css?v=6">
 </head>
 <body>
-<div id="cur-dot"></div>
-<div id="cur-ring"></div>
-<canvas id="bgcanvas"></canvas>
+<a class="skip" href="#main">Skip to main content</a>
+<div id="cur-dot" aria-hidden="true"></div>
+<div id="cur-ring" aria-hidden="true"></div>
+<canvas id="bgcanvas" aria-hidden="true"></canvas>
 <nav id="nav">
   <div class="nav-logo">
     <a href="index.html" aria-label="ORKD CORP home"><img src="logo.png" alt="ORKD CORP" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
@@ -42,6 +41,7 @@
   <a href="contact.html" onclick="closeMob()">Contact</a>
   <a href="contact.html" onclick="closeMob()" style="color:#00f5ff">Get Started</a>
 </div>
+<main id="main" tabindex="-1">
 <header class="page-hero">
   <div role="navigation" class="crumbs rv" aria-label="Breadcrumb"><a href="index.html">Home</a> / Company</div><div class="sec-label rv">Company</div>
   <h1 class="sec-h2 rv d1">A Colorado Technology Company Built to Scale</h1>
@@ -52,7 +52,7 @@
     <div><span class="stat-n">15</span><span class="stat-l">Years Building for the Web</span></div>
     <div><span class="stat-n">7</span><span class="stat-l">Client Websites Launched</span></div>
     <div><span class="stat-n">2</span><span class="stat-l">Live Client Platforms</span></div>
-    <div><span class="stat-n">AA</span><span class="stat-l">WCAG 2.1 Accessibility</span></div>
+    <div><span class="stat-n">AA</span><span class="stat-l">WCAG 2.1 Design Standard</span></div>
   </div>
   <div class="about-grid">
     <div class="rv">
@@ -72,9 +72,9 @@
   <div class="sec-label rv">What Sets Us Apart</div>
   <h2 class="sec-h2 rv d1" style="font-size:clamp(24px,4vw,44px)">Excellence You Can Verify</h2>
   <div class="addon-grid">
-    <div class="addon rv"><h3>Proven in Production</h3><p>Booking, instant pricing, payments, hiring and staff tools running live for real businesses today.</p></div>
+    <div class="addon rv"><h3>Proven in Production</h3><p>Booking, instant pricing, payments, hiring and staff tools running live today.</p></div>
     <div class="addon rv d1"><h3>Design-to-Code, One Team</h3><p>Researchers, designers and engineers work as one team, so nothing is lost between Figma and launch.</p></div>
-    <div class="addon rv d2"><h3>Accessible by Default</h3><p>WCAG 2.1 AA color contrast, keyboard access and screen-reader support verified on every page we ship.</p></div>
+    <div class="addon rv d2"><h3>Accessible by Default</h3><p>WCAG 2.1 AA color contrast, keyboard access and screen-reader support built into how we design, code and test.</p></div>
     <div class="addon rv d3"><h3>Modern Cloud Stack</h3><p>Serverless APIs, managed databases and automated deployments that scale without heavy infrastructure costs.</p></div>
   </div>
 </div>
@@ -114,15 +114,16 @@
     <a href="tel:+19804221679" class="btn-outline">Call (980) 422-1679 &rarr;</a>
   </div>
 </section>
+</main>
 <footer>
   <div class="ft-grid">
     <div>
       <img src="logo.png" alt="ORKD CORP" class="ft-logo-img" onerror="this.style.display='none'">
       <p class="ft-about">Optimized. Responsive. Kinetic. Design. Websites researched, designed in Figma and built by hand to turn visitors into customers.</p>
       <div class="ft-socials">
-        <a href="https://www.tiktok.com/@orkdshop" target="_blank" rel="noopener" class="ft-soc" aria-label="TikTok">TT</a>
-        <a href="mailto:info@orkdcorp.com" class="ft-soc" aria-label="Email">@</a>
-        <a href="tel:+19804221679" class="ft-soc" aria-label="Call">&#9990;</a>
+        <a href="https://www.tiktok.com/@orkdshop" target="_blank" rel="noopener" class="ft-soc" aria-label="TikTok"><span class="ic" data-i="TT" aria-hidden="true"></span></a>
+        <a href="mailto:info@orkdcorp.com" class="ft-soc" aria-label="Email"><span class="ic" data-i="@" aria-hidden="true"></span></a>
+        <a href="tel:+19804221679" class="ft-soc" aria-label="Call"><span class="ic" data-i="&#9990;" aria-hidden="true"></span></a>
       </div>
     </div>
     <div>
@@ -162,11 +163,14 @@
   <div class="ft-bottom">
     <p class="ft-copy">&copy; 2026 ORKD CORP. All rights reserved. | (980) 422-1679</p>
     <div class="ft-legal">
-      <a href="policy.html">Privacy Policy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="privacy.html#cookies">Cookie Notice</a>
       <a href="policy.html">Terms of Service</a>
+      <a href="policy.html#refunds">Refund Policy</a>
+      <button type="button" class="motion-btn" id="motionBtn">Pause background motion</button>
     </div>
   </div>
 </footer>
-<script src="js/site.js?v=5"></script>
+<script src="js/site.js?v=6"></script>
 </body>
 </html>
