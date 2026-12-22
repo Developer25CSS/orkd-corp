@@ -1,0 +1,17 @@
+/* News page, the newest announcement on the home page, and the message form */
+(function(){
+"use strict";
+const S=Store,$=s=>document.querySelector(s),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const WHO={store:"It’s a Thrift Store",charity:"Charity’s Hope"},when=t=>new Date(t).toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric",timeZone:"America/Denver"});
+let all=null,f="all";
+function card(p){const a=el("article","post "+p.who),t=el("div","t");if(p.photo){const i=el("img");i.src=S.url(p.photo.id);i.alt=p.photo.alt;i.loading="lazy";a.append(i)}t.append(el("p","who",WHO[p.who]),el("h3","",p.title),el("p","when",p.sample?"Sample announcement":when(p.created)));p.body.split(/\n+/).forEach(x=>t.append(el("p","",x)));a.append(t);return a}
+function news(){const b=$("#posts");if(!all)return;const r=all.filter(p=>p.who!=="sale"&&(f==="all"||p.who===f));if(b)b.replaceChildren(...r.map(card));if(b&&!r.length)b.append(el("p","panel lead","No announcements right now. Please check back soon."));document.querySelectorAll("#nf button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.f===f));
+ const h=$("#latest"),t=S.today(),sales=all.filter(p=>p.who==="sale").sort((a,b)=>a.from<b.from?-1:1),n=sales.find(p=>p.from<=t)||all.find(p=>p.who!=="sale");tickets(sales,t);if(h){h.hidden=!n;if(n){$("#lt").textContent=n.title;const sl=n.who==="sale",a=h.querySelector("a");$("#lw").textContent=sl?"On sale now, "+n.deal+(n.sample?" (sample)":""):WHO[n.who]+(n.sample?", sample announcement":", "+when(n.created));a.textContent=sl?"See the sale":"Read the news";a.href=S.preview?(sl?"#sales":"#news"):(sl?"sales.html":"news.html")}}}
+function tickets(l,t){const a=$("#onnow"),b=$("#soon");if(!a)return;const mk=p=>{const e=el("li","tick"),d=el("div","stub"),x=new Date(p.from+"T12:00:00Z"),g=el("div","tb");d.append(el("span","",x.toLocaleDateString("en-US",{month:"short",timeZone:"UTC"})),el("b","",x.getUTCDate()),el("span","",x.toLocaleDateString("en-US",{weekday:"short",timeZone:"UTC"})));d.setAttribute("aria-hidden","true");
+  g.append(el("p","deal",p.deal),el("h3","",p.title),el("p","when",(p.from===p.until?S.long(p.from):S.long(p.from)+" to "+S.long(p.until))+(p.sample?". Sample date":"")));p.body.split(/\n+/).forEach(q=>g.append(el("p","",q)));if(p.photo){const i=el("img");i.src=S.url(p.photo.id);i.alt=p.photo.alt;g.append(i)}e.append(d,g);return e};
+ const now=l.filter(p=>p.from<=t),nx=l.filter(p=>p.from>t);a.replaceChildren(...now.map(mk));b.replaceChildren(...nx.map(mk));$("#nownone").hidden=!!now.length;$("#soonnone").hidden=!!nx.length}
+document.querySelectorAll("#nf button").forEach(b=>b.addEventListener("click",()=>{f=b.dataset.f;news()}));
+const load=()=>S.posts().then(r=>{all=S.live(r);news()}).catch(()=>{all=[];news()});if($("#posts")||$("#latest")||$("#onnow")){load();if(S.preview)addEventListener("hashchange",load)}
+document.querySelectorAll(".msg").forEach(m=>m.addEventListener("submit",async e=>{e.preventDefault();const o=m.querySelector(".note"),b=m.querySelector("[type=submit]"),d=Object.fromEntries(new FormData(m));b.disabled=true;o.hidden=false;o.className="note";o.textContent="Sending your message.";
+ try{await S.send(d);m.reset();o.className="note ok";o.textContent=S.preview?"Saved. In this preview it goes to Messages on the staff page.":"Thank you. We have your message and will get back to you."}catch(x){o.className="note bad";o.textContent=x.message}b.disabled=false}));
+})();
